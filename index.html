@@ -28,19 +28,44 @@
 
   <section class="hero" id="home">
     <div class="hero-content">
-      <h2 class="hero-title">Hello, I'm <span>Nabin Tiwari</span></h2>
-      <h3 class="hero-subtitle">Full Stack .NET Developer</h3>
-      <p class="hero-text">Building scalable web applications with .NET, Angular, and Azure. Passionate about clean code
-        and efficient solutions.</p>
+      <p class="hero-greeting">Welcome to my portfolio</p>
+      <h2 class="hero-title">Hello, I'm <span class="typing-name">Nabin Tiwari</span></h2>
+      <h3 class="hero-subtitle">.NET | Azure | Angular Developer</h3>
+      <p class="hero-text">Building enterprise-grade applications with ASP.NET Core, deploying to Azure Cloud, 
+        and crafting responsive frontends with Angular. Specialized in microservices, cloud architecture, and full-stack development.</p>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-number">1+</span>
+          <span class="stat-label">Years Experience</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">10+</span>
+          <span class="stat-label">Projects Completed</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">5+</span>
+          <span class="stat-label">Technologies</span>
+        </div>
+      </div>
       <div class="btn-group">
-        <a class="btn btn-hire" href="#contact">Hire Me</a>
-        <a class="btn btn-outline" href="#projects">View Work</a>
+        <a class="btn btn-hire" href="#contact"><i class="fas fa-paper-plane"></i> Hire Me</a>
+        <a class="btn btn-outline" href="#projects"><i class="fas fa-eye"></i> View Work</a>
       </div>
     </div>
     <div class="hero-image">
       <div class="image-container">
         <img src="images/profile.png" alt="Nabin Tiwari">
+        <div class="image-decoration"></div>
       </div>
+      <div class="floating-icons">
+        <div class="float-icon" title=".NET"><i class="fab fa-microsoft"></i></div>
+        <div class="float-icon" title="Azure"><i class="fas fa-cloud"></i></div>
+        <div class="float-icon" title="Angular"><i class="fab fa-angular"></i></div>
+        <div class="float-icon" title="SQL Server"><i class="fas fa-database"></i></div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <i class="fas fa-chevron-down"></i>
     </div>
   </section>
 
@@ -182,7 +207,7 @@
       <!-- View More Button -->
       <div class="view-more-wrapper">
         <button class="btn view-more-btn">
-          View More <span id="arrow-icon">›</span>
+          <i class="fas fa-plus"></i> View More
         </button>
       </div>
     </div>
@@ -193,13 +218,13 @@
       <h2 class="section-title">About Me</h2>
       <div class="about-content">
         <div class="about-text">
-          <h3>.NET Developer with Full Stack Experience</h3>
-          <p>I'm a passionate .NET developer with 6 months of professional experience building enterprise-grade web
-            applications. My journey in software development began with a strong foundation in computer science and has
-            evolved through hands-on experience with modern web technologies.</p>
-          <p>I specialize in creating robust backend services with ASP.NET Core and building responsive frontends with
-            Angular. My approach combines technical excellence with clean architecture principles to deliver
-            maintainable and scalable solutions.</p>
+          <h3>.NET | Azure | Angular Developer</h3>
+          <p>I'm a dedicated Full Stack Developer specializing in Microsoft technologies. With hands-on experience in 
+            ASP.NET Core, Azure Cloud Services, and Angular, I build scalable enterprise applications that deliver 
+            real business value.</p>
+          <p>My expertise spans the entire development lifecycle - from designing RESTful APIs and microservices 
+            architecture to deploying cloud-native solutions on Azure. I'm passionate about clean code, 
+            performance optimization, and creating seamless user experiences.</p>
           <div class="personal-info">
             <div class="info-item">
               <span class="info-label">Name:</span>
@@ -219,8 +244,8 @@
             </div>
           </div>
           <div class="btn-group">
-            <a class="btn" href="#">Download CV</a>
-            <a class="btn btn-outline" href="#contact">Contact Me</a>
+            <a class="btn" href="#"><i class="fas fa-download"></i> Download CV</a>
+            <a class="btn btn-outline" href="#contact"><i class="fas fa-comments"></i> Contact Me</a>
           </div>
         </div>
         <div class="about-image">
@@ -488,7 +513,7 @@
           <div class="form-group">
             <textarea id="message" placeholder="Your Message" required></textarea>
           </div>
-          <button type="submit" class="btn">Send Message</button>
+          <button type="submit" class="btn"><i class="fas fa-paper-plane"></i> Send Message</button>
         </form>
       </div>
     </div>
@@ -498,12 +523,20 @@
     <div class="container footer">
       <div class="footer-content">
         <div class="footer-logo">Nabin <span>Tiwari</span></div>
-        <p class="footer-text">Full Stack .NET Developer building modern web applications.</p>
+        <p class="footer-text">.NET | Azure | Angular Developer building modern enterprise applications.</p>
         <div class="social-links">
-          <a href="https://github.com/tywarinabin"><i class="fab fa-github"></i></a>
-          <a href="https://www.linkedin.com/in/nabintiwari/"><i class="fab fa-linkedin"></i></a>
-          <a href="#"><i class="fab fa-twitter"></i></a>
-          <a href="#"><i class="fab fa-stack-overflow"></i></a>
+          <a href="https://github.com/tywarinabin" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/nabintiwari/" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="Stack Overflow"><i class="fab fa-stack-overflow"></i></a>
+          <a href="mailto:nabintywari111@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+        </div>
+        <div class="footer-links">
+          <a href="#home">Home</a>
+          <a href="#projects">Projects</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact">Contact</a>
         </div>
         <div class="copyright">
           &copy; 2025 Nabin Tiwari. All rights reserved.

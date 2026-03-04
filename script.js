@@ -1,5 +1,50 @@
 document.addEventListener('DOMContentLoaded', function() {
-  // Mobile menu toggle
+  // ========================================
+  // CURSOR FOLLOWER EFFECT (Professional Touch)
+  // ========================================
+  const cursor = document.createElement('div');
+  cursor.classList.add('cursor-follower');
+  document.body.appendChild(cursor);
+  
+  const cursorDot = document.createElement('div');
+  cursorDot.classList.add('cursor-dot');
+  document.body.appendChild(cursorDot);
+
+  let mouseX = 0, mouseY = 0;
+  let cursorX = 0, cursorY = 0;
+
+  document.addEventListener('mousemove', (e) => {
+    mouseX = e.clientX;
+    mouseY = e.clientY;
+    cursorDot.style.left = mouseX + 'px';
+    cursorDot.style.top = mouseY + 'px';
+  });
+
+  function animateCursor() {
+    cursorX += (mouseX - cursorX) * 0.1;
+    cursorY += (mouseY - cursorY) * 0.1;
+    cursor.style.left = cursorX + 'px';
+    cursor.style.top = cursorY + 'px';
+    requestAnimationFrame(animateCursor);
+  }
+  animateCursor();
+
+  // Scale cursor on hover over interactive elements
+  const interactiveElements = document.querySelectorAll('a, button, .btn, .project-card, .skill-item, .contact-card');
+  interactiveElements.forEach(el => {
+    el.addEventListener('mouseenter', () => {
+      cursor.style.transform = 'translate(-50%, -50%) scale(1.5)';
+      cursor.style.borderColor = 'var(--primary-color)';
+    });
+    el.addEventListener('mouseleave', () => {
+      cursor.style.transform = 'translate(-50%, -50%) scale(1)';
+      cursor.style.borderColor = 'var(--accent-color)';
+    });
+  });
+
+  // ========================================
+  // MOBILE MENU TOGGLE
+  // ========================================
   const menuToggle = document.querySelector('.menu-toggle');
   const nav = document.querySelector('nav');
   
@@ -10,7 +55,9 @@ document.addEventListener('DOMContentLoaded', function() {
     menuToggle.querySelector('i').classList.toggle('fa-times');
   });
 
-  // Smooth scrolling for navigation links
+  // ========================================
+  // SMOOTH SCROLLING
+  // ========================================
   document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     anchor.addEventListener('click', function(e) {
       e.preventDefault();
@@ -20,7 +67,6 @@ document.addEventListener('DOMContentLoaded', function() {
       
       const targetElement = document.querySelector(targetId);
       if (targetElement) {
-        // Close mobile menu if open
         nav.classList.remove('active');
         menuToggle.classList.remove('active');
         menuToggle.querySelector('i').classList.add('fa-bars');
@@ -34,7 +80,9 @@ document.addEventListener('DOMContentLoaded', function() {
     });
   });
 
-  // Back to top button
+  // ========================================
+  // BACK TO TOP BUTTON
+  // ========================================
   const backToTopButton = document.getElementById('backToTop');
   
   window.addEventListener('scroll', () => {
@@ -52,7 +100,9 @@ document.addEventListener('DOMContentLoaded', function() {
     });
   });
 
-  // Animate progress bars when they come into view
+  // ========================================
+  // PROGRESS BAR ANIMATION
+  // ========================================
   const animateProgressBars = () => {
     const progressBars = document.querySelectorAll('.progress');
     
@@ -63,93 +113,161 @@ document.addEventListener('DOMContentLoaded', function() {
       const observer = new IntersectionObserver((entries) => {
         entries.forEach(entry => {
           if (entry.isIntersecting) {
-            bar.style.width = width + '%';
+            setTimeout(() => {
+              bar.style.width = width + '%';
+            }, 200);
             observer.unobserve(entry.target);
           }
         });
-      }, { threshold: 0.5 });
+      }, { threshold: 0.3 });
       
       observer.observe(bar);
     });
   };
 
-  // Animate timeline items when they come into view
+  // ========================================
+  // TIMELINE ANIMATION
+  // ========================================
   const animateTimelineItems = () => {
     const timelineItems = document.querySelectorAll('.timeline-item');
     
-    timelineItems.forEach(item => {
+    timelineItems.forEach((item, index) => {
       const observer = new IntersectionObserver((entries) => {
         entries.forEach(entry => {
           if (entry.isIntersecting) {
-            entry.target.classList.add('visible');
+            setTimeout(() => {
+              entry.target.classList.add('visible');
+            }, index * 150);
             observer.unobserve(entry.target);
           }
         });
-      }, { threshold: 0.5 });
+      }, { threshold: 0.3 });
       
       observer.observe(item);
     });
   };
 
-  // Form submission
-  // const contactForm = document.getElementById('contactForm');
-  // if (contactForm) {
-  //   contactForm.addEventListener('submit', function(e) {
-  //     e.preventDefault();
+  // ========================================
+  // SECTION REVEAL ANIMATION
+  // ========================================
+  const revealSections = () => {
+    const sections = document.querySelectorAll('section');
+    
+    sections.forEach(section => {
+      section.classList.add('reveal');
       
-  //     // Get form values
-  //     const name = document.getElementById('name').value;
-  //     const email = document.getElementById('email').value;
-  //     const subject = document.getElementById('subject').value;
-  //     const message = document.getElementById('message').value;
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('active');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.1 });
       
-  //     // Basic form validation
-  //     if (!name || !email || !subject || !message) {
-  //       alert('Please fill in all fields.');
-  //       return;
-  //     }
-      
-  //     // Here you would typically send the form data to a server
-  //     console.log('Form submitted:', { name, email, subject, message });
-      
-  //     // Show success message
-  //     alert('Thank you for your message! I will get back to you soon.');
-      
-  //     // Reset form
-  //     contactForm.reset();
-  //   });
-  // }
+      observer.observe(section);
+    });
+  };
 
-  // Header scroll effect
+  // ========================================
+  // COUNTER ANIMATION FOR STATS
+  // ========================================
+  const animateCounters = () => {
+    const counters = document.querySelectorAll('.stat-number');
+    
+    counters.forEach(counter => {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            const target = parseInt(counter.textContent);
+            let current = 0;
+            const increment = target / 50;
+            const duration = 2000;
+            const stepTime = duration / 50;
+            
+            const timer = setInterval(() => {
+              current += increment;
+              if (current >= target) {
+                counter.textContent = target + '+';
+                clearInterval(timer);
+              } else {
+                counter.textContent = Math.floor(current) + '+';
+              }
+            }, stepTime);
+            
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.5 });
+      
+      observer.observe(counter);
+    });
+  };
+
+  // ========================================
+  // HEADER SCROLL EFFECT
+  // ========================================
   window.addEventListener('scroll', function() {
     const header = document.querySelector('header');
     if (window.scrollY > 50) {
       header.classList.add('scrolled');
-      header.style.padding = '1rem 2rem';
-      header.style.boxShadow = '0 4px 10px rgba(0, 0, 0, 0.2)';
     } else {
       header.classList.remove('scrolled');
-      header.style.padding = '1.5rem 2rem';
-      header.style.boxShadow = '0 2px 5px rgba(0, 0, 0, 0.1)';
     }
   });
 
-  // Project card hover effect
+  // ========================================
+  // PROJECT CARD TILT EFFECT
+  // ========================================
   const projectCards = document.querySelectorAll('.project-card');
   projectCards.forEach(card => {
-    card.addEventListener('mouseenter', () => {
-      card.querySelector('.project-overlay').style.opacity = '1';
+    card.addEventListener('mousemove', (e) => {
+      const rect = card.getBoundingClientRect();
+      const x = e.clientX - rect.left;
+      const y = e.clientY - rect.top;
+      const centerX = rect.width / 2;
+      const centerY = rect.height / 2;
+      const rotateX = (y - centerY) / 20;
+      const rotateY = (centerX - x) / 20;
+      
+      card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateY(-8px)`;
     });
+    
     card.addEventListener('mouseleave', () => {
-      card.querySelector('.project-overlay').style.opacity = '0';
+      card.style.transform = 'perspective(1000px) rotateX(0) rotateY(0) translateY(0)';
     });
   });
 
-  // Initialize animations
+  // ========================================
+  // SKILL ITEMS HOVER EFFECT
+  // ========================================
+  const skillItems = document.querySelectorAll('.skill-item');
+  skillItems.forEach(item => {
+    item.addEventListener('mouseenter', () => {
+      const progress = item.querySelector('.progress');
+      if (progress) {
+        progress.style.filter = 'brightness(1.2)';
+      }
+    });
+    item.addEventListener('mouseleave', () => {
+      const progress = item.querySelector('.progress');
+      if (progress) {
+        progress.style.filter = 'brightness(1)';
+      }
+    });
+  });
+
+  // ========================================
+  // INITIALIZE ANIMATIONS
+  // ========================================
   animateProgressBars();
   animateTimelineItems();
+  revealSections();
+  animateCounters();
 
-  // Lazy loading images
+  // ========================================
+  // LAZY LOADING IMAGES
+  // ========================================
   const images = document.querySelectorAll('img[data-src]');
   const imageObserver = new IntersectionObserver((entries, observer) => {
     entries.forEach(entry => {
@@ -164,7 +282,9 @@ document.addEventListener('DOMContentLoaded', function() {
 
   images.forEach(img => imageObserver.observe(img));
 
-  // Active navigation link highlighting
+  // ========================================
+  // ACTIVE NAVIGATION HIGHLIGHTING
+  // ========================================
   const sections = document.querySelectorAll('section');
   const navLinks = document.querySelectorAll('nav a');
 
@@ -184,24 +304,64 @@ document.addEventListener('DOMContentLoaded', function() {
       }
     });
   });
+
+  // ========================================
+  // TYPING EFFECT FOR HERO
+  // ========================================
+  const typingElement = document.querySelector('.typing-name');
+  if (typingElement) {
+    const text = typingElement.textContent;
+    typingElement.textContent = '';
+    typingElement.style.borderRight = '3px solid var(--primary-color)';
+    
+    let i = 0;
+    const typeWriter = () => {
+      if (i < text.length) {
+        typingElement.textContent += text.charAt(i);
+        i++;
+        setTimeout(typeWriter, 100);
+      } else {
+        setTimeout(() => {
+          typingElement.style.borderRight = 'none';
+        }, 1000);
+      }
+    };
+    
+    setTimeout(typeWriter, 500);
+  }
 });
- document.querySelector('.view-more-btn').addEventListener('click', function () {
-    const hiddenProjects = document.querySelectorAll('.hidden-project');
-    const arrowIcon = document.getElementById('arrow-icon');
-    const isExpanded = arrowIcon.textContent === '›';
 
-    hiddenProjects.forEach(project => {
-      project.style.display = isExpanded ? 'block' : 'none';
-    });
+// ========================================
+// VIEW MORE PROJECTS
+// ========================================
+document.querySelector('.view-more-btn').addEventListener('click', function () {
+  const hiddenProjects = document.querySelectorAll('.hidden-project');
+  const isExpanded = this.classList.contains('expanded');
 
-    arrowIcon.textContent = isExpanded ? '˅' : '›';
-    this.innerHTML = isExpanded ? 'View Less <span id="arrow-icon">˅</span>' : 'View More <span id="arrow-icon">›</span>';
+  hiddenProjects.forEach((project, index) => {
+    if (!isExpanded) {
+      project.style.display = 'block';
+      project.style.animation = `fadeInUp 0.5s ease-out ${index * 0.1}s forwards`;
+    } else {
+      project.style.display = 'none';
+    }
   });
 
+  this.classList.toggle('expanded');
+  this.innerHTML = isExpanded 
+    ? '<i class="fas fa-plus"></i> View More' 
+    : '<i class="fas fa-minus"></i> View Less';
+});
 
+// ========================================
+// CONTACT FORM SUBMISSION
+// ========================================
 document.getElementById('contactForm').addEventListener('submit', function (e) {
   e.preventDefault();
 
+  const submitBtn = this.querySelector('button[type="submit"]');
+  const originalText = submitBtn.innerHTML;
+  
   const data = {
     name: document.getElementById('name').value.trim(),
     email: document.getElementById('email').value.trim(),
@@ -209,23 +369,29 @@ document.getElementById('contactForm').addEventListener('submit', function (e) {
     message: document.getElementById('message').value.trim()
   };
 
-  // Basic form validation
   if (!data.name || !data.email || !data.subject || !data.message) {
     return;
   }
 
-  // Show success message
-  const successMessage = document.getElementById('successMessage');
-  successMessage.style.display = 'block';
-  
-  // Reset form
-  document.getElementById('contactForm').reset();
-  
-  // Hide success message after 5 seconds
-  setTimeout(() => {
-    successMessage.style.display = 'none';
-  }, 5000);
+  // Show loading state
+  submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sending...';
+  submitBtn.disabled = true;
 
-  // Simulate form submission (in real implementation, you would send to server)
+  // Simulate sending (replace with actual API call)
+  setTimeout(() => {
+    const successMessage = document.getElementById('successMessage');
+    successMessage.style.display = 'block';
+    
+    document.getElementById('contactForm').reset();
+    
+    submitBtn.innerHTML = '<i class="fas fa-check"></i> Sent!';
+    
+    setTimeout(() => {
+      submitBtn.innerHTML = originalText;
+      submitBtn.disabled = false;
+      successMessage.style.display = 'none';
+    }, 3000);
+  }, 1500);
+
   console.log('Form submitted:', data);
 });
