@@ -4,7 +4,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Nabin Tiwari | .NET Full Stack Developer</title>
+  <meta name="description" content="Nabin Tiwari — Full Stack Developer (Java & .NET), Cloud Engineer, Gen AI enthusiast, and Freelancer. Building modern, scalable applications.">
+  <meta property="og:title" content="Nabin Tiwari | Full Stack Developer & Freelancer">
+  <meta property="og:description" content="Java · .NET · Cloud · Gen AI · Freelancer — Portfolio of Nabin Tiwari">
+  <meta property="og:type" content="website">
+  <title>Nabin Tiwari | Full Stack Developer & Freelancer</title>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <link rel="stylesheet" href="style.css">
@@ -12,7 +16,7 @@
 
 <body>
   <header>
-    <h1>Nabin Tiwari</h1>
+    <a href="#home" class="brand">Nabin<span>.</span></a>
     <nav>
       <a href="#home">Home</a>
       <a href="#projects">Projects</a>
@@ -20,19 +24,35 @@
       <a href="#skills">Skills</a>
       <a href="#experience">Experience</a>
       <a href="#contact">Contact</a>
+      <a href="https://github.com/tywarinabin" target="_blank" rel="noopener" class="nav-icon" aria-label="GitHub"><i class="fab fa-github"></i></a>
+      <a href="https://www.linkedin.com/in/nabintiwari/" target="_blank" rel="noopener" class="nav-icon" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
     </nav>
-    <div class="menu-toggle">
+    <div class="menu-toggle" aria-label="Toggle menu" role="button">
       <i class="fas fa-bars"></i>
     </div>
   </header>
 
+  <!-- HERO -->
   <section class="hero" id="home">
     <div class="hero-content">
-      <p class="hero-greeting">Welcome to my portfolio</p>
-      <h2 class="hero-title">Hello, I'm <span class="typing-name">Nabin Tiwari</span></h2>
-      <h3 class="hero-subtitle">.NET | Azure | Angular Developer</h3>
-      <p class="hero-text">Building enterprise-grade applications with ASP.NET Core, deploying to Azure Cloud, 
-        and crafting responsive frontends with Angular. Specialized in microservices, cloud architecture, and full-stack development.</p>
+      <p class="hero-greeting">👋 Available for Freelance Work</p>
+      <h2 class="hero-title">Hi, I'm <span class="typing-name">Nabin Tiwari</span></h2>
+      <h3 class="hero-subtitle">Full Stack Developer · Cloud · Gen AI</h3>
+      <p class="hero-text">
+        I build production-ready applications using Java, .NET, and Angular — deployed on Azure Cloud.
+        I integrate Gen AI tools like Claude and GitHub Copilot into real workflows, and I'm passionate
+        about clean architecture, developer experience, and shipping things that actually work.
+      </p>
+
+      <!-- Role badges -->
+      <div class="role-badges">
+        <span class="badge"><i class="fab fa-java"></i> Java</span>
+        <span class="badge"><i class="fab fa-microsoft"></i> .NET</span>
+        <span class="badge"><i class="fas fa-cloud"></i> Azure</span>
+        <span class="badge"><i class="fas fa-robot"></i> Gen AI</span>
+        <span class="badge"><i class="fas fa-briefcase"></i> Freelancer</span>
+      </div>
+
       <div class="hero-stats">
         <div class="stat-item">
           <span class="stat-number">1+</span>
@@ -40,28 +60,30 @@
         </div>
         <div class="stat-item">
           <span class="stat-number">10+</span>
-          <span class="stat-label">Projects Completed</span>
+          <span class="stat-label">Projects Shipped</span>
         </div>
         <div class="stat-item">
           <span class="stat-number">5+</span>
-          <span class="stat-label">Technologies</span>
+          <span class="stat-label">Tech Stacks</span>
         </div>
       </div>
+
       <div class="btn-group">
         <a class="btn btn-hire" href="#contact"><i class="fas fa-paper-plane"></i> Hire Me</a>
         <a class="btn btn-outline" href="#projects"><i class="fas fa-eye"></i> View Work</a>
       </div>
     </div>
+
     <div class="hero-image">
       <div class="image-container">
         <img src="images/profile.png" alt="Nabin Tiwari">
         <div class="image-decoration"></div>
       </div>
       <div class="floating-icons">
-        <div class="float-icon" title=".NET"><i class="fab fa-microsoft"></i></div>
+        <div class="float-icon" title="Java"><i class="fab fa-java"></i></div>
         <div class="float-icon" title="Azure"><i class="fas fa-cloud"></i></div>
         <div class="float-icon" title="Angular"><i class="fab fa-angular"></i></div>
-        <div class="float-icon" title="SQL Server"><i class="fas fa-database"></i></div>
+        <div class="float-icon" title="Gen AI"><i class="fas fa-robot"></i></div>
       </div>
     </div>
     <div class="scroll-indicator">
@@ -69,113 +91,92 @@
     </div>
   </section>
 
+  <!-- PROJECTS -->
   <section id="projects" class="section-bg">
     <div class="container">
-      <h2 class="section-title">My Projects</h2>
-
+      <h2 class="section-title">Projects</h2>
       <div class="projects">
-        <!-- Visible Projects -->
+
         <div class="project-card">
           <div class="project-image">
-            <img src="images/project1.jpg" alt="Grocery Shop Management System">
+            <img src="images/resume_analyzer.png" alt="AI Resume Analyzer">
             <div class="project-overlay">
-              <a href="#" class="project-link"><i class="fas fa-link"></i></a>
-              <a href="#" class="project-code"><i class="fas fa-code"></i></a>
+              <a href="https://github.com/tywarinabin/Resume-Evaluator" target="_blank" rel="noopener" class="project-link"><i class="fas fa-link"></i></a>
+              <a href="https://github.com/tywarinabin/Resume-Evaluator" target="_blank" rel="noopener" class="project-code"><i class="fab fa-github"></i></a>
             </div>
           </div>
           <div class="project-content">
-            <h3>Grocery Shop Management System</h3>
-            <p>
-              A full-stack solution for managing grocery inventory, shop operations, user roles, billing, and real-time
-              order tracking with secure authentication and performance optimizations.
-            </p>
+            <span class="project-badge ai">Gen AI</span>
+            <h3>AI Resume Analyzer</h3>
+            <p>Compares resumes against job descriptions using Azure OpenAI and Semantic Kernel — generates match scores, flags missing skills, and suggests improvements.</p>
             <div class="tech-stack">
               <span class="tech-tag">ASP.NET Core</span>
-              <span class="tech-tag">Entity Framework Core</span>
-              <span class="tech-tag">Angular</span>
-              <span class="tech-tag">SQL Server</span>
-              <span class="tech-tag">Redis</span>
-              <span class="tech-tag">JWT Authentication</span>
-              <span class="tech-tag">REST API</span>
-              <span class="tech-tag">Git</span>
-              <span class="tech-tag">Postman</span>
-            </div>
-          </div>
-
-        </div>
-
-        <div class="project-card">
-          <div class="project-image">
-            <img src="images/project2.jpg" alt="Restaurant System">
-            <div class="project-overlay">
-              <a href="#" class="project-link"><i class="fas fa-link"></i></a>
-              <a href="#" class="project-code"><i class="fas fa-code"></i></a>
-            </div>
-          </div>
-          <div class="project-content">
-            <h3>Restaurant System</h3>
-            <p>
-              Scalable and modular microservice-based restaurant system handling menu management, order processing,
-              billing, and kitchen coordination with independent services for flexibility and performance.
-            </p>
-            <div class="tech-stack">
-              <span class="tech-tag">.NET 8</span>
-              <span class="tech-tag">ASP.NET Core Web API</span>
-              <span class="tech-tag">Entity Framework Core</span>
-              <span class="tech-tag">Angular</span>
-              <span class="tech-tag">SQL Server</span>
-              <span class="tech-tag">Redis</span>
-              <span class="tech-tag">Ocelot API Gateway</span>
-              <span class="tech-tag">JWT Authentication</span>
-              <span class="tech-tag">REST API</span>
-              <span class="tech-tag">Git</span>
-              <span class="tech-tag">Postman</span>
-              <span class="tech-tag">Swagger</span>
-              <span class="tech-tag">xUnit Testing</span>
-            </div>
-          </div>
-
-        </div>
-
-        <div class="project-card">
-          <div class="project-image">
-            <img src="images/resume_analyzer.png" alt="AI-powered Resume vs Job Description Analyzer">
-            <div class="project-overlay">
-              <a href="https://github.com/tywarinabin/Resume-Evaluator" class="project-link"><i class="fas fa-link"></i></a>
-              <a href="#" class="project-code"><i class="fas fa-code"></i></a>
-            </div>
-          </div>
-          <div class="project-content">
-            <h3>AI-powered Resume vs Job Description Analyzer</h3>
-            <p>Built an AI-powered Resume vs Job Description Analyzer using C# ASP.NET Web API, Semantic Kernel, and
-              Azure OpenAI. The system compares resume content with job requirements to generate match scores, detect
-              missing skills, and provide improvement suggestions.</p>
-            <div class="tech-stack">
-              <span class="tech-tag">ASP.NET Web API</span>
-              <span class="tech-tag">C#</span>
               <span class="tech-tag">Semantic Kernel</span>
               <span class="tech-tag">Azure OpenAI</span>
               <span class="tech-tag">Angular</span>
               <span class="tech-tag">TypeScript</span>
-              <span class="tech-tag">Bootstrap</span>
-              <span class="tech-tag">REST API</span>
-              <span class="tech-tag">Embeddings</span>
             </div>
           </div>
         </div>
 
-        <!-- Hidden Projects -->
-        <div class="project-card hidden-project">
+        <div class="project-card">
           <div class="project-image">
-            <img src="images/project4.jpg" alt="Chat App">
+            <img src="images/project2.jpg" alt="Restaurant Microservices System">
             <div class="project-overlay">
               <a href="#" class="project-link"><i class="fas fa-link"></i></a>
-              <a href="#" class="project-code"><i class="fas fa-code"></i></a>
+              <a href="#" class="project-code"><i class="fab fa-github"></i></a>
             </div>
           </div>
           <div class="project-content">
-            <h3>Chat Application</h3>
-            <p>Real-time chat with group messaging, SignalR, and authentication.</p>
+            <span class="project-badge cloud">Cloud · Microservices</span>
+            <h3>Restaurant Management System</h3>
+            <p>Microservice-based system for menu, orders, billing, and kitchen coordination — built with Ocelot API Gateway, Redis caching, and JWT auth.</p>
+            <div class="tech-stack">
+              <span class="tech-tag">.NET 8</span>
+              <span class="tech-tag">Ocelot Gateway</span>
+              <span class="tech-tag">Redis</span>
+              <span class="tech-tag">Angular</span>
+              <span class="tech-tag">SQL Server</span>
+              <span class="tech-tag">xUnit</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-image">
+            <img src="images/project1.jpg" alt="Grocery Shop Management">
+            <div class="project-overlay">
+              <a href="#" class="project-link"><i class="fas fa-link"></i></a>
+              <a href="#" class="project-code"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <div class="project-content">
+            <span class="project-badge fullstack">Full Stack</span>
+            <h3>Grocery Shop Management</h3>
+            <p>End-to-end shop management with inventory tracking, user roles, billing, and real-time order updates — secured with JWT and optimized with Redis.</p>
+            <div class="tech-stack">
+              <span class="tech-tag">ASP.NET Core</span>
+              <span class="tech-tag">EF Core</span>
+              <span class="tech-tag">Angular</span>
+              <span class="tech-tag">Redis</span>
+              <span class="tech-tag">SQL Server</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hidden projects -->
+        <div class="project-card hidden-project">
+          <div class="project-image">
+            <img src="images/project4.jpg" alt="Real-time Chat App">
+            <div class="project-overlay">
+              <a href="#" class="project-link"><i class="fas fa-link"></i></a>
+              <a href="#" class="project-code"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <div class="project-content">
+            <span class="project-badge fullstack">Full Stack</span>
+            <h3>Real-time Chat App</h3>
+            <p>Group messaging with real-time delivery via SignalR, user authentication, and a clean responsive UI.</p>
             <div class="tech-stack">
               <span class="tech-tag">ASP.NET Core</span>
               <span class="tech-tag">SignalR</span>
@@ -189,12 +190,13 @@
             <img src="images/project5.jpg" alt="Portfolio CMS">
             <div class="project-overlay">
               <a href="#" class="project-link"><i class="fas fa-link"></i></a>
-              <a href="#" class="project-code"><i class="fas fa-code"></i></a>
+              <a href="#" class="project-code"><i class="fab fa-github"></i></a>
             </div>
           </div>
           <div class="project-content">
+            <span class="project-badge fullstack">Full Stack</span>
             <h3>Portfolio CMS</h3>
-            <p>Custom content management system for managing personal portfolios.</p>
+            <p>Custom CMS for managing portfolio content — built with Razor Pages and EF Core with admin dashboard.</p>
             <div class="tech-stack">
               <span class="tech-tag">.NET Core</span>
               <span class="tech-tag">Razor Pages</span>
@@ -202,9 +204,8 @@
             </div>
           </div>
         </div>
-      </div>
 
-      <!-- View More Button -->
+      </div>
       <div class="view-more-wrapper">
         <button class="btn view-more-btn">
           <i class="fas fa-plus"></i> View More
@@ -213,41 +214,81 @@
     </div>
   </section>
 
+  <!-- ABOUT -->
   <section id="about">
     <div class="container">
       <h2 class="section-title">About Me</h2>
       <div class="about-content">
         <div class="about-text">
-          <h3>.NET | Azure | Angular Developer</h3>
-          <p>I'm a dedicated Full Stack Developer specializing in Microsoft technologies. With hands-on experience in 
-            ASP.NET Core, Azure Cloud Services, and Angular, I build scalable enterprise applications that deliver 
-            real business value.</p>
-          <p>My expertise spans the entire development lifecycle - from designing RESTful APIs and microservices 
-            architecture to deploying cloud-native solutions on Azure. I'm passionate about clean code, 
-            performance optimization, and creating seamless user experiences.</p>
+          <h3>Developer · Freelancer · Tech Enthusiast</h3>
+          <p>
+            I'm a full stack developer with hands-on experience in both Java and .NET ecosystems.
+            I design and build scalable backend APIs, cloud-native services on Azure, and responsive
+            frontends with Angular — from idea to deployment.
+          </p>
+          <p>
+            I actively use Gen AI tools — Claude and GitHub Copilot — not just as autocomplete,
+            but as real development partners for architecture decisions, code reviews, and building
+            AI-powered features. I'm always exploring what's next in tech.
+          </p>
+
+          <!-- What I do cards -->
+          <div class="what-i-do">
+            <div class="do-card">
+              <i class="fas fa-code"></i>
+              <div>
+                <strong>Full Stack Dev</strong>
+                <span>Java · .NET · Angular</span>
+              </div>
+            </div>
+            <div class="do-card">
+              <i class="fas fa-cloud"></i>
+              <div>
+                <strong>Cloud Engineering</strong>
+                <span>Azure · CI/CD · Microservices</span>
+              </div>
+            </div>
+            <div class="do-card">
+              <i class="fas fa-robot"></i>
+              <div>
+                <strong>Gen AI Integration</strong>
+                <span>Claude · Copilot · OpenAI</span>
+              </div>
+            </div>
+            <div class="do-card">
+              <i class="fas fa-briefcase"></i>
+              <div>
+                <strong>Freelance</strong>
+                <span>Available for projects</span>
+              </div>
+            </div>
+          </div>
+
           <div class="personal-info">
             <div class="info-item">
-              <span class="info-label">Name:</span>
+              <span class="info-label">Name</span>
               <span class="info-value">Nabin Tiwari</span>
             </div>
             <div class="info-item">
-              <span class="info-label">Email:</span>
+              <span class="info-label">Email</span>
               <span class="info-value">nabintywari111@gmail.com</span>
             </div>
             <div class="info-item">
-              <span class="info-label">Experience:</span>
-              <span class="info-value">1 Years</span>
+              <span class="info-label">Experience</span>
+              <span class="info-value">1+ Year</span>
             </div>
             <div class="info-item">
-              <span class="info-label">Location:</span>
-              <span class="info-value">Waling, Syangja - Nepal</span>
+              <span class="info-label">Location</span>
+              <span class="info-value">Waling, Syangja — Nepal</span>
             </div>
           </div>
+
           <div class="btn-group">
             <a class="btn" href="#"><i class="fas fa-download"></i> Download CV</a>
-            <a class="btn btn-outline" href="#contact"><i class="fas fa-comments"></i> Contact Me</a>
+            <a class="btn btn-outline" href="#contact"><i class="fas fa-comments"></i> Let's Talk</a>
           </div>
         </div>
+
         <div class="about-image">
           <div class="image-frame">
             <img src="images/profile.png" alt="Nabin Tiwari">
@@ -257,229 +298,128 @@
     </div>
   </section>
 
+  <!-- SKILLS -->
   <section id="skills" class="section-bg">
     <div class="container">
       <h2 class="section-title">Technical Skills</h2>
       <div class="skills-container">
         <div class="skills-column">
           <div class="skill-item">
-            <div class="skill-info">
-              <span class="skill-name">C#</span>
-              <span class="skill-percent">85%</span>
-            </div>
-            <div class="progress-bar">
-              <div class="progress" data-width="85"></div>
-            </div>
+            <div class="skill-info"><span class="skill-name">Java</span><span class="skill-percent">75%</span></div>
+            <div class="progress-bar"><div class="progress" data-width="75"></div></div>
           </div>
           <div class="skill-item">
-            <div class="skill-info">
-              <span class="skill-name">ASP.NET Core</span>
-              <span class="skill-percent">80%</span>
-            </div>
-            <div class="progress-bar">
-              <div class="progress" data-width="80"></div>
-            </div>
+            <div class="skill-info"><span class="skill-name">C# / .NET Core</span><span class="skill-percent">85%</span></div>
+            <div class="progress-bar"><div class="progress" data-width="85"></div></div>
           </div>
           <div class="skill-item">
-            <div class="skill-info">
-              <span class="skill-name">Entity Framework</span>
-              <span class="skill-percent">75%</span>
-            </div>
-            <div class="progress-bar">
-              <div class="progress" data-width="75"></div>
-            </div>
+            <div class="skill-info"><span class="skill-name">ASP.NET Core Web API</span><span class="skill-percent">80%</span></div>
+            <div class="progress-bar"><div class="progress" data-width="80"></div></div>
           </div>
           <div class="skill-item">
-            <div class="skill-info">
-              <span class="skill-name">HTML5</span>
-              <span class="skill-percent">90%</span>
-            </div>
-            <div class="progress-bar">
-              <div class="progress" data-width="90"></div>
-            </div>
+            <div class="skill-info"><span class="skill-name">Entity Framework Core</span><span class="skill-percent">75%</span></div>
+            <div class="progress-bar"><div class="progress" data-width="75"></div></div>
           </div>
           <div class="skill-item">
-            <div class="skill-info">
-              <span class="skill-name">CSS3</span>
-              <span class="skill-percent">85%</span>
-            </div>
-            <div class="progress-bar">
-              <div class="progress" data-width="85"></div>
-            </div>
+            <div class="skill-info"><span class="skill-name">Angular</span><span class="skill-percent">75%</span></div>
+            <div class="progress-bar"><div class="progress" data-width="75"></div></div>
           </div>
           <div class="skill-item">
-            <div class="skill-info">
-              <span class="skill-name">Git</span>
-              <span class="skill-percent">70%</span>
-            </div>
-            <div class="progress-bar">
-              <div class="progress" data-width="70"></div>
-            </div>
+            <div class="skill-info"><span class="skill-name">JavaScript / TypeScript</span><span class="skill-percent">80%</span></div>
+            <div class="progress-bar"><div class="progress" data-width="80"></div></div>
           </div>
           <div class="skill-item">
-            <div class="skill-info">
-              <span class="skill-name">GitHub</span>
-              <span class="skill-percent">75%</span>
-            </div>
-            <div class="progress-bar">
-              <div class="progress" data-width="75"></div>
-            </div>
-          </div>
-          <div class="skill-item">
-            <div class="skill-info">
-              <span class="skill-name">Microsoft Azure</span>
-              <span class="skill-percent">60%</span>
-            </div>
-            <div class="progress-bar">
-              <div class="progress" data-width="60"></div>
-            </div>
-          </div>
-          <div class="skill-item">
-            <div class="skill-info">
-              <span class="skill-name">REST APIs</span>
-              <span class="skill-percent">70%</span>
-            </div>
-            <div class="progress-bar">
-              <div class="progress" data-width="70"></div>
-            </div>
+            <div class="skill-info"><span class="skill-name">HTML5 / CSS3</span><span class="skill-percent">90%</span></div>
+            <div class="progress-bar"><div class="progress" data-width="90"></div></div>
           </div>
         </div>
 
         <div class="skills-column">
           <div class="skill-item">
-            <div class="skill-info">
-              <span class="skill-name">JavaScript</span>
-              <span class="skill-percent">80%</span>
-            </div>
-            <div class="progress-bar">
-              <div class="progress" data-width="80"></div>
-            </div>
+            <div class="skill-info"><span class="skill-name">Microsoft Azure</span><span class="skill-percent">65%</span></div>
+            <div class="progress-bar"><div class="progress" data-width="65"></div></div>
           </div>
           <div class="skill-item">
-            <div class="skill-info">
-              <span class="skill-name">Angular</span>
-              <span class="skill-percent">75%</span>
-            </div>
-            <div class="progress-bar">
-              <div class="progress" data-width="75"></div>
-            </div>
+            <div class="skill-info"><span class="skill-name">Azure OpenAI / Semantic Kernel</span><span class="skill-percent">60%</span></div>
+            <div class="progress-bar"><div class="progress" data-width="60"></div></div>
           </div>
           <div class="skill-item">
-            <div class="skill-info">
-              <span class="skill-name">Bootstrap</span>
-              <span class="skill-percent">85%</span>
-            </div>
-            <div class="progress-bar">
-              <div class="progress" data-width="85"></div>
-            </div>
+            <div class="skill-info"><span class="skill-name">GitHub Copilot / Claude</span><span class="skill-percent">85%</span></div>
+            <div class="progress-bar"><div class="progress" data-width="85"></div></div>
           </div>
           <div class="skill-item">
-            <div class="skill-info">
-              <span class="skill-name">Java</span>
-              <span class="skill-percent">70%</span>
-            </div>
-            <div class="progress-bar">
-              <div class="progress" data-width="70"></div>
-            </div>
+            <div class="skill-info"><span class="skill-name">SQL Server</span><span class="skill-percent">80%</span></div>
+            <div class="progress-bar"><div class="progress" data-width="80"></div></div>
           </div>
           <div class="skill-item">
-            <div class="skill-info">
-              <span class="skill-name">SQL Server</span>
-              <span class="skill-percent">80%</span>
-            </div>
-            <div class="progress-bar">
-              <div class="progress" data-width="80"></div>
-            </div>
+            <div class="skill-info"><span class="skill-name">Redis</span><span class="skill-percent">45%</span></div>
+            <div class="progress-bar"><div class="progress" data-width="45"></div></div>
           </div>
           <div class="skill-item">
-            <div class="skill-info">
-              <span class="skill-name">Microservices</span>
-              <span class="skill-percent">30%</span>
-            </div>
-            <div class="progress-bar">
-              <div class="progress" data-width="30"></div>
-            </div>
+            <div class="skill-info"><span class="skill-name">Microservices / API Gateway</span><span class="skill-percent">55%</span></div>
+            <div class="progress-bar"><div class="progress" data-width="55"></div></div>
           </div>
           <div class="skill-item">
-            <div class="skill-info">
-              <span class="skill-name">Redis</span>
-              <span class="skill-percent">40%</span>
-            </div>
-            <div class="progress-bar">
-              <div class="progress" data-width="40"></div>
-            </div>
-          </div>
-
-          <div class="skill-item">
-            <div class="skill-info">
-              <span class="skill-name">System Design</span>
-              <span class="skill-percent">30%</span>
-            </div>
-            <div class="progress-bar">
-              <div class="progress" data-width="30"></div>
-            </div>
-          </div>
-          <div class="skill-item">
-            <div class="skill-info">
-              <span class="skill-name">Tailwind CSS</span>
-              <span class="skill-percent">20%</span>
-            </div>
-            <div class="progress-bar">
-              <div class="progress" data-width="20"></div>
-            </div>
+            <div class="skill-info"><span class="skill-name">Git / GitHub</span><span class="skill-percent">80%</span></div>
+            <div class="progress-bar"><div class="progress" data-width="80"></div></div>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-
+  <!-- EXPERIENCE -->
   <section id="experience">
     <div class="container">
       <h2 class="section-title">Experience & Education</h2>
       <div class="timeline">
-        <div class="timeline-item">
-          <div class="timeline-date">2025 August - Present</div>
+
+        <div class="timeline-item left">
+          <div class="timeline-date">Aug 2025 — Present</div>
           <div class="timeline-content">
+            <span class="timeline-badge work">Work</span>
             <h3>Junior .NET Developer</h3>
             <h4>EPAM Systems</h4>
-            <p>Developing and maintaining enterprise web applications using ASP.NET Core and Angular. Collaborating with
-              cross-functional teams to deliver high-quality software solutions.</p>
+            <p>Building and maintaining enterprise web applications with ASP.NET Core and Angular. Using GitHub Copilot and Claude to accelerate development and improve code quality.</p>
           </div>
         </div>
-        <div class="timeline-item">
-          <div class="timeline-date">2025 Jan - 2025 June</div>
+
+        <div class="timeline-item right">
+          <div class="timeline-date">Jan 2025 — Jun 2025</div>
           <div class="timeline-content">
+            <span class="timeline-badge work">Internship</span>
             <h3>Full Stack .NET Intern</h3>
             <h4>EPAM Systems</h4>
-            <p>Assisted in developing RESTful APIs and web applications. Gained hands-on experience with Entity
-              Framework and Azure services.</p>
+            <p>Developed RESTful APIs and Angular frontends. Gained hands-on experience with Entity Framework, Azure services, and microservices architecture.</p>
           </div>
         </div>
-        <div class="timeline-item">
-          <div class="timeline-date">2021 - 2025</div>
+
+        <div class="timeline-item left">
+          <div class="timeline-date">2021 — 2025</div>
           <div class="timeline-content">
-            <h3>B.Tech in Computer Science</h3>
+            <span class="timeline-badge edu">Education</span>
+            <h3>B.Tech — Computer Science</h3>
             <h4>LNCT University, India</h4>
-            <p>Specialized in software engineering with strong foundations in algorithms, databases, object-oriented
-              programming, and system design. Gained hands-on experience in full-stack development through academic
-              projects and training programs.</p>
+            <p>Strong foundation in algorithms, OOP, databases, and system design. Built multiple full-stack projects and explored cloud and AI technologies during final year.</p>
           </div>
         </div>
+
       </div>
     </div>
   </section>
 
+  <!-- CONTACT -->
   <section id="contact" class="section-bg">
     <div class="container">
       <h2 class="section-title">Get In Touch</h2>
       <div class="contact-container">
         <div class="contact-info">
+          <p class="contact-intro">Open to full-time roles, freelance projects, and collaborations. Let's build something great together.</p>
           <div class="contact-card">
             <i class="fas fa-map-marker-alt"></i>
             <div class="contact-details">
               <h3>Location</h3>
-              <p>Waling, Syangja - Nepal </p>
+              <p>Waling, Syangja — Nepal</p>
             </div>
           </div>
           <div class="contact-card">
@@ -493,25 +433,33 @@
             <i class="fas fa-phone"></i>
             <div class="contact-details">
               <h3>Phone</h3>
-              <a href="tel:+9779841234567">+977 9848244885</a>
+              <a href="tel:+9779848244885">+977 9848244885</a>
+            </div>
+          </div>
+          <div class="contact-card">
+            <i class="fab fa-github"></i>
+            <div class="contact-details">
+              <h3>GitHub</h3>
+              <a href="https://github.com/tywarinabin" target="_blank" rel="noopener">github.com/tywarinabin</a>
             </div>
           </div>
         </div>
+
         <form id="contactForm" class="contact-form">
           <div class="success-message" id="successMessage">
-            <i class="fas fa-check-circle"></i> Thank you for your message! We will reach out to you soon.
+            <i class="fas fa-check-circle"></i> Message sent! I'll get back to you soon.
           </div>
           <div class="form-group">
-            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="text" id="name" placeholder="Your Name" aria-label="Your Name" required>
           </div>
           <div class="form-group">
-            <input type="email" id="email" placeholder="Your Email" required>
+            <input type="email" id="email" placeholder="Your Email" aria-label="Your Email" required>
           </div>
           <div class="form-group">
-            <input type="text" id="subject" placeholder="Subject" required>
+            <input type="text" id="subject" placeholder="Subject" aria-label="Subject" required>
           </div>
           <div class="form-group">
-            <textarea id="message" placeholder="Your Message" required></textarea>
+            <textarea id="message" placeholder="Your Message" aria-label="Your Message" required></textarea>
           </div>
           <button type="submit" class="btn"><i class="fas fa-paper-plane"></i> Send Message</button>
         </form>
@@ -519,14 +467,15 @@
     </div>
   </section>
 
+  <!-- FOOTER -->
   <footer>
     <div class="container footer">
       <div class="footer-content">
         <div class="footer-logo">Nabin <span>Tiwari</span></div>
-        <p class="footer-text">.NET | Azure | Angular Developer building modern enterprise applications.</p>
+        <p class="footer-text">Full Stack Developer · Cloud · Gen AI · Freelancer</p>
         <div class="social-links">
-          <a href="https://github.com/tywarinabin" aria-label="GitHub"><i class="fab fa-github"></i></a>
-          <a href="https://www.linkedin.com/in/nabintiwari/" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+          <a href="https://github.com/tywarinabin" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/nabintiwari/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
           <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
           <a href="#" aria-label="Stack Overflow"><i class="fab fa-stack-overflow"></i></a>
           <a href="mailto:nabintywari111@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
@@ -544,6 +493,17 @@
       </div>
     </div>
   </footer>
+
+  <!-- Congrats overlay -->
+  <div class="congrats-overlay" id="congratsOverlay" role="dialog" aria-modal="true" aria-label="Message sent">
+    <div class="congrats-box">
+      <div class="confetti-container" id="confettiContainer"></div>
+      <div class="congrats-icon">🎉</div>
+      <h2 class="congrats-title">Message Sent!</h2>
+      <p class="congrats-sub">Thanks for reaching out, <strong id="senderName"></strong>!<br>I'll get back to you soon.</p>
+      <button class="btn congrats-close" id="congratsClose">Awesome!</button>
+    </div>
+  </div>
 
   <div class="back-to-top" id="backToTop">
     <i class="fas fa-arrow-up"></i>

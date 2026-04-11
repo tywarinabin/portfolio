@@ -361,7 +361,7 @@ document.getElementById('contactForm').addEventListener('submit', function (e) {
 
   const submitBtn = this.querySelector('button[type="submit"]');
   const originalText = submitBtn.innerHTML;
-  
+
   const data = {
     name: document.getElementById('name').value.trim(),
     email: document.getElementById('email').value.trim(),
@@ -369,29 +369,50 @@ document.getElementById('contactForm').addEventListener('submit', function (e) {
     message: document.getElementById('message').value.trim()
   };
 
-  if (!data.name || !data.email || !data.subject || !data.message) {
-    return;
-  }
+  if (!data.name || !data.email || !data.subject || !data.message) return;
 
-  // Show loading state
   submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sending...';
   submitBtn.disabled = true;
 
-  // Simulate sending (replace with actual API call)
   setTimeout(() => {
-    const successMessage = document.getElementById('successMessage');
-    successMessage.style.display = 'block';
-    
     document.getElementById('contactForm').reset();
-    
-    submitBtn.innerHTML = '<i class="fas fa-check"></i> Sent!';
-    
-    setTimeout(() => {
-      submitBtn.innerHTML = originalText;
-      submitBtn.disabled = false;
-      successMessage.style.display = 'none';
-    }, 3000);
+    submitBtn.innerHTML = originalText;
+    submitBtn.disabled = false;
+    showCongrats(data.name);
   }, 1500);
 
   console.log('Form submitted:', data);
 });
+
+function showCongrats(name) {
+  const overlay = document.getElementById('congratsOverlay');
+  document.getElementById('senderName').textContent = name;
+  spawnConfetti();
+  overlay.classList.add('show');
+
+  document.getElementById('congratsClose').onclick = () => {
+    overlay.classList.remove('show');
+  };
+
+  overlay.addEventListener('click', (e) => {
+    if (e.target === overlay) overlay.classList.remove('show');
+  }, { once: true });
+}
+
+function spawnConfetti() {
+  const container = document.getElementById('confettiContainer');
+  container.innerHTML = '';
+  const colors = ['#1164d9', '#7c3aed', '#f59e0b', '#ef4444', '#10b981', '#ec4899', '#06b6d4'];
+  for (let i = 0; i < 60; i++) {
+    const piece = document.createElement('div');
+    piece.className = 'confetti-piece';
+    piece.style.left = Math.random() * 100 + '%';
+    piece.style.background = colors[Math.floor(Math.random() * colors.length)];
+    piece.style.width = (Math.random() * 8 + 6) + 'px';
+    piece.style.height = (Math.random() * 8 + 6) + 'px';
+    piece.style.borderRadius = Math.random() > 0.5 ? '50%' : '2px';
+    piece.style.animationDuration = (Math.random() * 1.5 + 1) + 's';
+    piece.style.animationDelay = (Math.random() * 0.8) + 's';
+    container.appendChild(piece);
+  }
+}
