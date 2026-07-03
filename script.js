@@ -1,3 +1,73 @@
+// ========================================
+// GOOGLE ANALYTICS HELPER
+// ========================================
+globalThis.trackEvent = function(eventName, eventParams = {}) {
+  if (typeof gtag === 'function') {
+    gtag('event', eventName, eventParams);
+  }
+};
+
+function handleProgressBarIntersect(entries, obs) {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      const bar = entry.target;
+      const width = bar.dataset.width;
+      setTimeout(() => {
+        bar.style.width = width + '%';
+      }, 200);
+      obs.unobserve(bar);
+    }
+  });
+}
+
+function handleTimelineIntersect(entries, obs) {
+  const timelineItems = document.querySelectorAll('.timeline-item');
+  const itemsArray = Array.from(timelineItems);
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      const item = entry.target;
+      const index = itemsArray.indexOf(item);
+      setTimeout(() => {
+        item.classList.add('visible');
+      }, index * 150);
+      obs.unobserve(item);
+    }
+  });
+}
+
+function handleSectionReveal(entries, obs) {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('active');
+      obs.unobserve(entry.target);
+    }
+  });
+}
+
+function handleCounterIntersect(entries, obs) {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      const counter = entry.target;
+      const target = Number.parseInt(counter.textContent);
+      let current = 0;
+      const increment = target / 50;
+      const stepTime = 2000 / 50;
+      
+      const timer = setInterval(() => {
+        current += increment;
+        if (current >= target) {
+          counter.textContent = target + '+';
+          clearInterval(timer);
+        } else {
+          counter.textContent = Math.floor(current) + '+';
+        }
+      }, stepTime);
+      
+      obs.unobserve(counter);
+    }
+  });
+}
+
 document.addEventListener('DOMContentLoaded', function() {
   // ========================================
   // CURSOR FOLLOWER EFFECT (Professional Touch)
@@ -106,21 +176,10 @@ document.addEventListener('DOMContentLoaded', function() {
   const animateProgressBars = () => {
     const progressBars = document.querySelectorAll('.progress');
     
+    const observer = new IntersectionObserver(handleProgressBarIntersect, { threshold: 0.3 });
+    
     progressBars.forEach(bar => {
-      const width = bar.getAttribute('data-width');
       bar.style.width = '0';
-      
-      const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-          if (entry.isIntersecting) {
-            setTimeout(() => {
-              bar.style.width = width + '%';
-            }, 200);
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.3 });
-      
       observer.observe(bar);
     });
   };
@@ -131,20 +190,9 @@ document.addEventListener('DOMContentLoaded', function() {
   const animateTimelineItems = () => {
     const timelineItems = document.querySelectorAll('.timeline-item');
     
-    timelineItems.forEach((item, index) => {
-      const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-          if (entry.isIntersecting) {
-            setTimeout(() => {
-              entry.target.classList.add('visible');
-            }, index * 150);
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.3 });
-      
-      observer.observe(item);
-    });
+    const observer = new IntersectionObserver(handleTimelineIntersect, { threshold: 0.3 });
+    
+    timelineItems.forEach(item => observer.observe(item));
   };
 
   // ========================================
@@ -153,18 +201,10 @@ document.addEventListener('DOMContentLoaded', function() {
   const revealSections = () => {
     const sections = document.querySelectorAll('section');
     
+    const observer = new IntersectionObserver(handleSectionReveal, { threshold: 0.1 });
+    
     sections.forEach(section => {
       section.classList.add('reveal');
-      
-      const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('active');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.1 });
-      
       observer.observe(section);
     });
   };
@@ -175,33 +215,9 @@ document.addEventListener('DOMContentLoaded', function() {
   const animateCounters = () => {
     const counters = document.querySelectorAll('.stat-number');
     
-    counters.forEach(counter => {
-      const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-          if (entry.isIntersecting) {
-            const target = parseInt(counter.textContent);
-            let current = 0;
-            const increment = target / 50;
-            const duration = 2000;
-            const stepTime = duration / 50;
-            
-            const timer = setInterval(() => {
-              current += increment;
-              if (current >= target) {
-                counter.textContent = target + '+';
-                clearInterval(timer);
-              } else {
-                counter.textContent = Math.floor(current) + '+';
-              }
-            }, stepTime);
-            
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.5 });
-      
-      observer.observe(counter);
-    });
+    const observer = new IntersectionObserver(handleCounterIntersect, { threshold: 0.5 });
+    
+    counters.forEach(counter => observer.observe(counter));
   };
 
   // ========================================
@@ -274,7 +290,7 @@ document.addEventListener('DOMContentLoaded', function() {
       if (entry.isIntersecting) {
         const img = entry.target;
         img.src = img.dataset.src;
-        img.removeAttribute('data-src');
+        delete img.dataset.src;
         observer.unobserve(img);
       }
     });
@@ -329,6 +345,27 @@ document.addEventListener('DOMContentLoaded', function() {
     
     setTimeout(typeWriter, 500);
   }
+
+  // ========================================
+  // OUTBOUND & CONTACT LINK TRACKING
+  // ========================================
+  document.querySelectorAll('a[target="_blank"]').forEach(link => {
+    link.addEventListener('click', function() {
+      globalThis.trackEvent('outbound_link_click', {
+        link_url: this.href,
+        link_classes: this.className
+      });
+    });
+  });
+  
+  document.querySelectorAll('a[href^="mailto:"], a[href^="tel:"]').forEach(link => {
+    link.addEventListener('click', function() {
+      globalThis.trackEvent('contact_link_click', {
+        link_url: this.href,
+        link_type: this.href.startsWith('mailto:') ? 'email' : 'phone'
+      });
+    });
+  });
 });
 
 // ========================================
@@ -339,11 +376,11 @@ document.querySelector('.view-more-btn').addEventListener('click', function () {
   const isExpanded = this.classList.contains('expanded');
 
   hiddenProjects.forEach((project, index) => {
-    if (!isExpanded) {
+    if (isExpanded) {
+      project.style.display = 'none';
+    } else {
       project.style.display = 'block';
       project.style.animation = `fadeInUp 0.5s ease-out ${index * 0.1}s forwards`;
-    } else {
-      project.style.display = 'none';
     }
   });
 
@@ -351,6 +388,10 @@ document.querySelector('.view-more-btn').addEventListener('click', function () {
   this.innerHTML = isExpanded 
     ? '<i class="fas fa-plus"></i> View More' 
     : '<i class="fas fa-minus"></i> View Less';
+
+  globalThis.trackEvent('view_more_projects', {
+    action: isExpanded ? 'collapse' : 'expand'
+  });
 });
 
 // ========================================
@@ -373,6 +414,11 @@ document.getElementById('contactForm').addEventListener('submit', function (e) {
 
   submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sending...';
   submitBtn.disabled = true;
+
+  globalThis.trackEvent('generate_lead', {
+    form_id: 'contactForm',
+    lead_subject: data.subject
+  });
 
   setTimeout(() => {
     document.getElementById('contactForm').reset();
