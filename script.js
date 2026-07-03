@@ -366,6 +366,48 @@ document.addEventListener('DOMContentLoaded', function() {
       });
     });
   });
+
+  // ========================================
+  // CONVOCATIONS SLIDER
+  // ========================================
+  const slider = document.querySelector('.slider');
+  if(slider) {
+    const slides = document.querySelectorAll('.slide');
+    const prevBtn = document.querySelector('.prev-btn');
+    const nextBtn = document.querySelector('.next-btn');
+    const dots = document.querySelectorAll('.dot');
+    let currentIndex = 0;
+    
+    function updateSlider(index) {
+      slider.style.transform = `translateX(-${index * 100}%)`;
+      dots.forEach(dot => dot.classList.remove('active'));
+      if(dots[index]) dots[index].classList.add('active');
+      
+      slides.forEach(slide => slide.classList.remove('active'));
+      if(slides[index]) slides[index].classList.add('active');
+    }
+    
+    if(nextBtn) {
+      nextBtn.addEventListener('click', () => {
+        currentIndex = (currentIndex + 1) % slides.length;
+        updateSlider(currentIndex);
+      });
+    }
+    
+    if(prevBtn) {
+      prevBtn.addEventListener('click', () => {
+        currentIndex = (currentIndex - 1 + slides.length) % slides.length;
+        updateSlider(currentIndex);
+      });
+    }
+    
+    dots.forEach((dot, idx) => {
+      dot.addEventListener('click', () => {
+        currentIndex = idx;
+        updateSlider(currentIndex);
+      });
+    });
+  }
 });
 
 // ========================================
