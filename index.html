@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Nabin Tiwari — Full Stack Developer (Java &amp; .NET), Cloud Engineer, Gen AI builder, and Freelancer. Building clean, scalable backend and frontend applications on Azure.">
-  <meta name="keywords" content="Nabin Tiwari, Full Stack Developer, .NET Developer, Java Developer, Cloud Engineer, Azure, OpenAI, Gen AI, Angular, Freelance Developer">
+  <meta name="description" content="Nabin Tiwari — Full Stack Developer (.NET &amp; Angular), Cloud Engineer, Gen AI builder, and Freelancer. Building clean, scalable backend and frontend applications on Azure.">
+  <meta name="keywords" content="Nabin Tiwari, Full Stack Developer, .NET Developer, Angular Developer, Cloud Engineer, Azure, Azure DevOps, OpenAI, Gen AI, WPF, Freelance Developer">
   <meta name="author" content="Nabin Tiwari">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#f3f6fb" id="themeColorMeta">
@@ -13,7 +13,7 @@
 
   <!-- Open Graph -->
   <meta property="og:title" content="Nabin Tiwari | Full Stack Developer &amp; Cloud Engineer">
-  <meta property="og:description" content="Java · .NET · Angular · Azure · Gen AI — Portfolio of Nabin Tiwari">
+  <meta property="og:description" content=".NET · Angular · Azure · DevOps · Gen AI — Portfolio of Nabin Tiwari">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.nabin-tiwari.com.np/">
   <meta property="og:image" content="https://www.nabin-tiwari.com.np/images/profile.png">
@@ -21,7 +21,7 @@
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Nabin Tiwari | Full Stack Developer &amp; Cloud Engineer">
-  <meta name="twitter:description" content="Java · .NET · Angular · Azure · Gen AI — Portfolio of Nabin Tiwari">
+  <meta name="twitter:description" content=".NET · Angular · Azure · DevOps · Gen AI — Portfolio of Nabin Tiwari">
   <meta name="twitter:image" content="https://www.nabin-tiwari.com.np/images/profile.png">
 
   <title>Nabin Tiwari | Full Stack Developer &amp; Cloud Engineer</title>
@@ -34,7 +34,7 @@
     "name": "Nabin Tiwari",
     "url": "https://www.nabin-tiwari.com.np/",
     "jobTitle": "Full Stack Developer & Cloud Engineer",
-    "description": "Full Stack Developer (Java & .NET), Cloud Engineer, Gen AI builder, and Freelancer.",
+    "description": "Full Stack Developer (.NET & Angular), Cloud Engineer, Gen AI builder, and Freelancer.",
     "address": {
       "@type": "PostalAddress",
       "addressLocality": "Waling, Syangja",
@@ -60,7 +60,7 @@
           if (meta) meta.setAttribute('content', '#070b14');
         }
       } catch (_err) {
-        // Storage/matchMedia unavailable; default to light theme.
+        // Storage unavailable; default to light theme.
       }
     })();
   </script>
@@ -73,40 +73,8 @@
   <!-- Icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
 
-  <!-- Tailwind CSS (Vanilla Play CDN — zero Node.js/build step) -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    if (window.tailwind) {
-      window.tailwind.config = {
-        darkMode: 'class',
-        theme: {
-          extend: {
-            fontFamily: {
-              sans: ['"Plus Jakarta Sans"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
-              mono: ['"JetBrains Mono"', 'ui-monospace', 'SFMono-Regular', 'monospace']
-            },
-            colors: {
-              brand: {
-                50: '#eff6ff',
-                100: '#dbeafe',
-                200: '#bfdbfe',
-                300: '#93c5fd',
-                400: '#60a5fa',
-                500: '#3b82f6',
-                600: '#2563eb',
-                700: '#1d4ed8',
-                800: '#1e40af',
-                900: '#1e3a8a'
-              }
-            }
-          }
-        }
-      };
-    }
-  </script>
-
-  <!-- Custom Liquid Glass Design System -->
-  <link rel="stylesheet" href="style.css">
+  <!-- Standalone Vanilla CSS (GitHub Pages guaranteed, cache-busted) -->
+  <link rel="stylesheet" href="style.css?v=20261219">
 
   <!-- Google Analytics -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZG9GKSYCWC"></script>
@@ -118,7 +86,7 @@
   </script>
 </head>
 
-<body class="font-sans text-slate-900 dark:text-slate-100 antialiased selection:bg-brand-500/20">
+<body>
   <a href="#main-content" class="skip-link">Skip to main content</a>
 
   <!-- Ambient Liquid Background -->
@@ -129,80 +97,59 @@
   </div>
   <div class="liquid-grid-overlay" aria-hidden="true"></div>
 
-  <!-- No-JS Fallback Banner -->
   <noscript>
-    <div class="fixed inset-x-0 top-0 z-50 bg-amber-100 px-4 py-2 text-center text-xs font-medium text-amber-900 border-b border-amber-200">
-      JavaScript is disabled. Core portfolio content remains readable, while interactive filters, theme switching, and form validation require JavaScript.
+    <div class="noscript-banner">
+      JavaScript is disabled. Core portfolio content remains readable; theme switching, filters, and form validation require JavaScript.
     </div>
   </noscript>
 
-  <!-- Floating Liquid Glass Header (Mobile-First) -->
-  <header class="fixed inset-x-0 top-0 z-50 px-3 pt-3 sm:px-6 sm:pt-4">
-    <div id="siteHeader" class="liquid-nav mx-auto flex max-w-6xl items-center justify-between gap-2 rounded-2xl px-3.5 py-2 sm:rounded-full sm:px-5 sm:py-2.5">
-      <!-- Brand -->
-      <a href="#home" class="inline-flex min-h-11 items-center gap-1.5 rounded-full px-2 text-lg font-extrabold tracking-tight text-slate-900 dark:text-white transition hover:opacity-85 shrink-0">
-        <span>Nabin</span><span class="text-brand-600 dark:text-brand-400">.</span>
-      </a>
+  <!-- Floating Liquid Glass Header -->
+  <header class="site-header">
+    <div id="siteHeader" class="nav-bar">
+      <a href="#home" class="brand">Nabin<span class="brand-dot">.</span></a>
 
-      <!-- Desktop Nav -->
-      <nav aria-label="Primary navigation" class="desktop-only-nav hidden lg:flex items-center gap-1">
-        <a href="#home" class="nav-link rounded-full px-3.5 py-2 text-sm font-medium text-slate-600 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white transition">Home</a>
-        <a href="#projects" class="nav-link rounded-full px-3.5 py-2 text-sm font-medium text-slate-600 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white transition">Projects</a>
-        <a href="#about" class="nav-link rounded-full px-3.5 py-2 text-sm font-medium text-slate-600 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white transition">About</a>
-        <a href="#skills" class="nav-link rounded-full px-3.5 py-2 text-sm font-medium text-slate-600 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white transition">Skills</a>
-        <a href="#experience" class="nav-link rounded-full px-3.5 py-2 text-sm font-medium text-slate-600 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white transition">Experience</a>
-        <a href="#contact" class="nav-link rounded-full px-3.5 py-2 text-sm font-medium text-slate-600 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white transition">Contact</a>
+      <nav aria-label="Primary navigation" class="desktop-nav">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#contact" class="nav-link">Contact</a>
       </nav>
 
-      <!-- Utility Controls (Always Responsive) -->
-      <div class="flex items-center gap-1.5 sm:gap-2">
-        <a href="https://github.com/tywarinabin" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile" class="hidden sm:inline-flex h-10 w-10 items-center justify-center rounded-full text-slate-600 hover:text-slate-900 hover:bg-white/60 dark:text-slate-300 dark:hover:text-white dark:hover:bg-white/10 transition">
-          <i class="fab fa-github text-base" aria-hidden="true"></i>
+      <div class="nav-actions">
+        <a href="https://github.com/tywarinabin" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile" class="icon-btn icon-ghost">
+          <i class="fab fa-github" aria-hidden="true"></i>
         </a>
-        <a href="https://www.linkedin.com/in/nabintiwari/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile" class="hidden sm:inline-flex h-10 w-10 items-center justify-center rounded-full text-slate-600 hover:text-slate-900 hover:bg-white/60 dark:text-slate-300 dark:hover:text-white dark:hover:bg-white/10 transition">
-          <i class="fab fa-linkedin text-base" aria-hidden="true"></i>
+        <a href="https://www.linkedin.com/in/nabintiwari/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile" class="icon-btn icon-ghost">
+          <i class="fab fa-linkedin" aria-hidden="true"></i>
         </a>
 
-        <!-- Theme Toggle -->
-        <button type="button" id="themeToggle" aria-label="Switch to dark theme" aria-pressed="false" class="liquid-pill inline-flex h-11 w-11 items-center justify-center rounded-full text-slate-700 hover:text-brand-600 dark:text-slate-200 dark:hover:text-brand-300 transition cursor-pointer shrink-0">
-          <i class="fas fa-moon text-sm dark:hidden" aria-hidden="true"></i>
-          <i class="fas fa-sun text-sm hidden dark:inline" aria-hidden="true"></i>
+        <button type="button" id="themeToggle" aria-label="Switch to dark theme" aria-pressed="false" class="icon-btn liquid-pill">
+          <i class="fas fa-moon icon-moon" aria-hidden="true"></i>
+          <i class="fas fa-sun icon-sun" aria-hidden="true"></i>
         </button>
 
-        <!-- Mobile Menu Toggle -->
-        <button type="button" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileDrawer" class="liquid-pill inline-flex lg:hidden h-11 w-11 items-center justify-center rounded-full text-slate-700 hover:text-brand-600 dark:text-slate-200 dark:hover:text-brand-300 transition cursor-pointer shrink-0">
-          <i id="menuIcon" class="fas fa-bars text-base" aria-hidden="true"></i>
+        <button type="button" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileDrawer" class="icon-btn liquid-pill menu-toggle-btn">
+          <i id="menuIcon" class="fas fa-bars" aria-hidden="true"></i>
         </button>
       </div>
     </div>
 
-    <!-- Mobile Glass Drawer -->
-    <nav id="mobileDrawer" aria-label="Mobile navigation" class="mobile-drawer is-closed liquid-glass lg:hidden mx-auto mt-2 max-w-6xl rounded-3xl p-4 shadow-xl">
-      <div class="grid gap-1">
-        <a href="#home" class="mobile-nav-link nav-link flex min-h-11 items-center justify-between rounded-2xl px-4 py-2.5 text-sm font-semibold text-slate-700 dark:text-slate-200 hover:bg-white/60 dark:hover:bg-white/10 transition">
-          <span>Home</span><i class="fas fa-chevron-right text-xs opacity-50" aria-hidden="true"></i>
-        </a>
-        <a href="#projects" class="mobile-nav-link nav-link flex min-h-11 items-center justify-between rounded-2xl px-4 py-2.5 text-sm font-semibold text-slate-700 dark:text-slate-200 hover:bg-white/60 dark:hover:bg-white/10 transition">
-          <span>Projects</span><i class="fas fa-chevron-right text-xs opacity-50" aria-hidden="true"></i>
-        </a>
-        <a href="#about" class="mobile-nav-link nav-link flex min-h-11 items-center justify-between rounded-2xl px-4 py-2.5 text-sm font-semibold text-slate-700 dark:text-slate-200 hover:bg-white/60 dark:hover:bg-white/10 transition">
-          <span>About</span><i class="fas fa-chevron-right text-xs opacity-50" aria-hidden="true"></i>
-        </a>
-        <a href="#skills" class="mobile-nav-link nav-link flex min-h-11 items-center justify-between rounded-2xl px-4 py-2.5 text-sm font-semibold text-slate-700 dark:text-slate-200 hover:bg-white/60 dark:hover:bg-white/10 transition">
-          <span>Skills</span><i class="fas fa-chevron-right text-xs opacity-50" aria-hidden="true"></i>
-        </a>
-        <a href="#experience" class="mobile-nav-link nav-link flex min-h-11 items-center justify-between rounded-2xl px-4 py-2.5 text-sm font-semibold text-slate-700 dark:text-slate-200 hover:bg-white/60 dark:hover:bg-white/10 transition">
-          <span>Experience</span><i class="fas fa-chevron-right text-xs opacity-50" aria-hidden="true"></i>
-        </a>
-        <a href="#contact" class="mobile-nav-link nav-link flex min-h-11 items-center justify-between rounded-2xl px-4 py-2.5 text-sm font-semibold text-slate-700 dark:text-slate-200 hover:bg-white/60 dark:hover:bg-white/10 transition">
-          <span>Contact</span><i class="fas fa-chevron-right text-xs opacity-50" aria-hidden="true"></i>
-        </a>
+    <nav id="mobileDrawer" aria-label="Mobile navigation" class="mobile-drawer is-closed liquid-glass">
+      <div class="mobile-drawer-links">
+        <a href="#home" class="mobile-nav-link nav-link"><span>Home</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a>
+        <a href="#projects" class="mobile-nav-link nav-link"><span>Projects</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a>
+        <a href="#about" class="mobile-nav-link nav-link"><span>About</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a>
+        <a href="#skills" class="mobile-nav-link nav-link"><span>Skills</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a>
+        <a href="#experience" class="mobile-nav-link nav-link"><span>Experience</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a>
+        <a href="#contact" class="mobile-nav-link nav-link"><span>Contact</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a>
       </div>
-      <div class="mt-3 flex items-center gap-2 border-t border-slate-300/40 dark:border-white/10 pt-3">
-        <a href="https://github.com/tywarinabin" target="_blank" rel="noopener noreferrer" class="liquid-btn-secondary inline-flex min-h-11 flex-1 items-center justify-center gap-2 rounded-2xl px-4 text-sm font-semibold">
+      <div class="mobile-drawer-socials">
+        <a href="https://github.com/tywarinabin" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
           <i class="fab fa-github" aria-hidden="true"></i><span>GitHub</span>
         </a>
-        <a href="https://www.linkedin.com/in/nabintiwari/" target="_blank" rel="noopener noreferrer" class="liquid-btn-secondary inline-flex min-h-11 flex-1 items-center justify-center gap-2 rounded-2xl px-4 text-sm font-semibold">
+        <a href="https://www.linkedin.com/in/nabintiwari/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
           <i class="fab fa-linkedin" aria-hidden="true"></i><span>LinkedIn</span>
         </a>
       </div>
@@ -211,98 +158,561 @@
 
   <main id="main-content">
     <!-- ================================================================
-         HERO SECTION (Mobile-First Stack -> Desktop Asymmetric Grid)
+         HERO SECTION
          ================================================================ -->
-    <section id="home" class="relative mx-auto max-w-6xl px-4 pt-28 pb-16 sm:px-6 sm:pt-32 sm:pb-20 lg:px-8 lg:pt-36 lg:pb-24">
-      <div class="grid items-center gap-10 lg:grid-cols-12 lg:gap-12">
-        <!-- Profile Portrait (Top on Mobile, Right on Desktop) -->
-        <div class="order-1 flex justify-center lg:order-2 lg:col-span-5 lg:justify-end">
-          <div class="liquid-glass relative w-full max-w-[260px] rounded-[2rem] p-3 sm:max-w-[320px] lg:max-w-[360px]">
-            <div class="lazy-media-wrap aspect-[4/5] w-full rounded-[1.45rem] bg-slate-200/70 dark:bg-slate-800/70">
+    <section id="home" class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-visual">
+            <div class="liquid-glass portrait-card">
+              <div class="media-wrap portrait-frame">
+                <img
+                  src="images/profile.png"
+                  alt="Portrait of Nabin Tiwari, Full Stack Developer and Cloud Engineer"
+                  width="480"
+                  height="600"
+                  loading="eager"
+                  decoding="async"
+                >
+                <div class="media-fallback">
+                  <span class="media-fallback-badge">NT</span>
+                  <p>Nabin Tiwari</p>
+                </div>
+              </div>
+              <div class="liquid-pill portrait-caption">
+                <span class="portrait-location">
+                  <i class="fas fa-location-dot" aria-hidden="true"></i>
+                  Syangja, Nepal
+                </span>
+                <span class="portrait-tz">UTC+5:45</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-copy">
+            <div class="liquid-pill availability-pill">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span>Available for Freelance Work</span>
+            </div>
+
+            <h1 class="hero-title">
+              Hi, I'm <span class="gradient-text">Nabin Tiwari</span>
+            </h1>
+
+            <p class="hero-role">Full Stack Developer · Cloud · Gen AI</p>
+
+            <p class="hero-bio">
+              I build production-ready applications using .NET and Angular — deployed on Azure Cloud.
+              I integrate Gen AI tools like Claude and GitHub Copilot into real workflows, focusing on clean
+              architecture, developer experience, and reliable delivery.
+            </p>
+
+            <div class="stack-chips" aria-label="Core technologies">
+              <span class="liquid-pill chip"><i class="fab fa-microsoft" aria-hidden="true"></i>.NET</span>
+              <span class="liquid-pill chip"><i class="fab fa-angular" aria-hidden="true"></i>Angular</span>
+              <span class="liquid-pill chip"><i class="fas fa-cloud" aria-hidden="true"></i>Azure</span>
+              <span class="liquid-pill chip"><i class="fas fa-wand-magic-sparkles" aria-hidden="true"></i>Gen AI</span>
+            </div>
+
+            <div class="hero-cta">
+              <a href="#contact" class="btn btn-lg btn-primary">
+                <i class="fas fa-paper-plane" aria-hidden="true"></i>
+                <span>Hire Me</span>
+              </a>
+              <a href="#projects" class="btn btn-lg btn-secondary">
+                <span>View Projects</span>
+                <i class="fas fa-arrow-down" aria-hidden="true"></i>
+              </a>
+            </div>
+
+            <div class="liquid-glass stats-bar">
+              <div class="stat-item">
+                <div class="stat-counter" data-count-target="1" data-count-suffix="+">1+</div>
+                <div class="stat-label">Years Exp.</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-counter" data-count-target="10" data-count-suffix="+">10+</div>
+                <div class="stat-label">Projects</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-counter" data-count-target="10" data-count-suffix="+">10+</div>
+                <div class="stat-label">Tech Stacks</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         PROJECTS SECTION
+         ================================================================ -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="reveal-item section-header-row">
+          <div>
+            <p class="eyebrow">Selected Work</p>
+            <h2 class="section-title">Projects</h2>
+            <p class="section-subtitle">
+              Enterprise-inspired systems spanning Gen AI evaluation, distributed microservices, and full-stack web apps.
+            </p>
+          </div>
+
+          <div role="tablist" aria-label="Filter projects by category" class="filter-strip">
+            <button type="button" role="tab" aria-selected="true" data-filter="all" class="filter-btn is-active liquid-pill">All</button>
+            <button type="button" role="tab" aria-selected="false" data-filter="ai" class="filter-btn liquid-pill">Gen AI</button>
+            <button type="button" role="tab" aria-selected="false" data-filter="cloud" class="filter-btn liquid-pill">Cloud</button>
+            <button type="button" role="tab" aria-selected="false" data-filter="fullstack" class="filter-btn liquid-pill">Full Stack</button>
+          </div>
+        </div>
+
+        <div id="projectsGrid" class="projects-grid">
+          <!-- Project 1: AI Resume Analyzer (Lazy-Loaded Real Screenshot) -->
+          <article class="project-card reveal-item liquid-card" data-category="ai">
+            <div class="media-wrap project-media">
               <img
-                src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 5'/%3E"
-                data-src="images/profile.png"
-                alt="Portrait of Nabin Tiwari, Full Stack Developer and Cloud Engineer"
-                width="480"
-                height="600"
+                src="images/resume_analyzer.png"
+                alt="AI Resume Analyzer scoring dashboard screenshot"
+                width="640"
+                height="400"
                 loading="lazy"
                 decoding="async"
-                class="lazy-media h-full w-full object-cover object-top"
               >
-              <div class="media-fallback h-full w-full flex-col items-center justify-center gap-2 bg-gradient-to-br from-brand-100 to-indigo-100 dark:from-slate-800 dark:to-slate-900 p-6 text-center">
-                <span class="flex h-16 w-16 items-center justify-center rounded-2xl bg-white/80 dark:bg-white/10 text-xl font-extrabold text-brand-700 dark:text-brand-300 shadow-sm">NT</span>
-                <p class="text-xs font-medium text-slate-600 dark:text-slate-300">Nabin Tiwari</p>
+              <div class="media-fallback">
+                <span class="media-fallback-badge"><i class="fas fa-file-lines" aria-hidden="true"></i></span>
+                <p>AI Resume Analyzer Preview</p>
               </div>
             </div>
-            <!-- Compact Floating Caption Pill -->
-            <div class="liquid-pill mt-3 flex items-center justify-between gap-2 rounded-2xl px-3.5 py-2.5 text-xs">
-              <span class="inline-flex items-center gap-2 font-semibold text-slate-800 dark:text-slate-100 truncate">
-                <i class="fas fa-location-dot text-brand-600 dark:text-brand-400" aria-hidden="true"></i>
-                Syangja, Nepal
-              </span>
-              <span class="font-mono text-[11px] font-medium text-slate-500 dark:text-slate-400 shrink-0">UTC+5:45</span>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="badge badge-indigo">Gen AI</span>
+                <span class="meta-tag meta-tag-live">Open Source</span>
+              </div>
+              <h3 class="project-title">AI Resume Analyzer</h3>
+              <p class="project-desc">
+                Compares resumes against job descriptions using Azure OpenAI and Semantic Kernel — generates match scores, flags missing skills, and suggests improvements.
+              </p>
+              <div class="tech-tags">
+                <span class="tech-tag">ASP.NET Core</span>
+                <span class="tech-tag">Semantic Kernel</span>
+                <span class="tech-tag">Azure OpenAI</span>
+                <span class="tech-tag">Angular</span>
+              </div>
+              <div class="project-footer">
+                <a href="https://github.com/tywarinabin/Resume-Evaluator" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-secondary">
+                  <i class="fab fa-github" aria-hidden="true"></i>
+                  <span>View Code</span>
+                  <i class="fas fa-arrow-up-right-from-square" style="font-size:0.65rem;opacity:0.7" aria-hidden="true"></i>
+                </a>
+              </div>
             </div>
-          </div>
+          </article>
+
+          <!-- Project 2: Restaurant Management System -->
+          <article class="project-card reveal-item liquid-card" data-category="cloud">
+            <div class="project-media project-media-svg preview-blue">
+              <svg viewBox="0 0 320 180" role="img" aria-label="Microservices gateway architecture preview for Restaurant Management System">
+                <rect x="18" y="24" width="76" height="44" rx="10" style="fill:var(--svg-node-bg);stroke:rgba(59,130,246,0.5)" stroke-width="1.5"/>
+                <text x="56" y="43" text-anchor="middle" style="fill:var(--svg-text-dark)" font-size="9" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">Angular UI</text>
+                <text x="56" y="56" text-anchor="middle" style="fill:var(--svg-text-muted)" font-size="7.5" font-family="JetBrains Mono, monospace">JWT Client</text>
+
+                <line x1="94" y1="46" x2="122" y2="46" stroke="#3b82f6" stroke-width="1.8" stroke-dasharray="3 3"/>
+
+                <rect x="122" y="18" width="78" height="56" rx="12" fill="#2563eb"/>
+                <text x="161" y="43" text-anchor="middle" fill="#ffffff" font-size="9.5" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">Ocelot</text>
+                <text x="161" y="56" text-anchor="middle" fill="#dbeafe" font-size="7.5" font-family="JetBrains Mono, monospace">API Gateway</text>
+
+                <path d="M161 74 L161 95 M68 95 L254 95 M68 95 L68 110 M161 95 L161 110 M254 95 L254 110" stroke="#6366f1" stroke-width="1.6" fill="none"/>
+
+                <rect x="28" y="110" width="80" height="46" rx="10" style="fill:var(--svg-node-bg);stroke:rgba(99,102,241,0.45)" stroke-width="1.5"/>
+                <text x="68" y="131" text-anchor="middle" style="fill:var(--svg-text-dark)" font-size="9" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">Menu API</text>
+                <text x="68" y="144" text-anchor="middle" style="fill:var(--svg-text-muted)" font-size="7" font-family="JetBrains Mono, monospace">Redis Cache</text>
+
+                <rect x="121" y="110" width="80" height="46" rx="10" style="fill:var(--svg-node-bg);stroke:rgba(99,102,241,0.45)" stroke-width="1.5"/>
+                <text x="161" y="131" text-anchor="middle" style="fill:var(--svg-text-dark)" font-size="9" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">Orders API</text>
+                <text x="161" y="144" text-anchor="middle" style="fill:var(--svg-text-muted)" font-size="7" font-family="JetBrains Mono, monospace">Kitchen Sync</text>
+
+                <rect x="214" y="110" width="80" height="46" rx="10" style="fill:var(--svg-node-bg);stroke:rgba(99,102,241,0.45)" stroke-width="1.5"/>
+                <text x="254" y="131" text-anchor="middle" style="fill:var(--svg-text-dark)" font-size="9" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">Billing API</text>
+                <text x="254" y="144" text-anchor="middle" style="fill:var(--svg-text-muted)" font-size="7" font-family="JetBrains Mono, monospace">SQL Server</text>
+              </svg>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="badge badge-blue">Cloud · Microservices</span>
+                <span class="meta-tag">.NET 8</span>
+              </div>
+              <h3 class="project-title">Restaurant Management System</h3>
+              <p class="project-desc">
+                Microservice-based platform for menu, orders, billing, and kitchen coordination — built with Ocelot API Gateway, Redis caching, and JWT auth.
+              </p>
+              <div class="tech-tags">
+                <span class="tech-tag">.NET 8</span>
+                <span class="tech-tag">Ocelot Gateway</span>
+                <span class="tech-tag">Redis</span>
+                <span class="tech-tag">xUnit</span>
+              </div>
+              <div class="project-footer">
+                <a href="#contact" class="btn btn-sm btn-secondary">
+                  <i class="fas fa-envelope" aria-hidden="true"></i>
+                  <span>Request Demo / Repo</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: Grocery Shop Management -->
+          <article class="project-card reveal-item liquid-card" data-category="fullstack">
+            <div class="project-media project-media-svg preview-emerald">
+              <svg viewBox="0 0 320 180" role="img" aria-label="Inventory and billing dashboard preview for Grocery Shop Management">
+                <rect x="20" y="18" width="280" height="144" rx="14" style="fill:var(--svg-panel-bg);stroke:rgba(16,185,129,0.4)" stroke-width="1.5"/>
+                <circle cx="38" cy="34" r="4" fill="#ef4444" opacity="0.7"/>
+                <circle cx="52" cy="34" r="4" fill="#f59e0b" opacity="0.7"/>
+                <circle cx="66" cy="34" r="4" fill="#10b981" opacity="0.85"/>
+                <rect x="86" y="30" width="120" height="8" rx="4" style="fill:var(--svg-bar-2)"/>
+
+                <rect x="34" y="54" width="76" height="44" rx="9" fill="rgba(16,185,129,0.12)" stroke="rgba(16,185,129,0.32)"/>
+                <text x="44" y="72" fill="#059669" font-size="8" font-weight="600" font-family="Plus Jakarta Sans, sans-serif">Inventory</text>
+                <text x="44" y="88" style="fill:var(--svg-text-dark)" font-size="12" font-weight="800" font-family="JetBrains Mono, monospace">1,248</text>
+
+                <rect x="122" y="54" width="76" height="44" rx="9" fill="rgba(59,130,246,0.12)" stroke="rgba(59,130,246,0.32)"/>
+                <text x="132" y="72" fill="#2563eb" font-size="8" font-weight="600" font-family="Plus Jakarta Sans, sans-serif">Orders</text>
+                <text x="132" y="88" style="fill:var(--svg-text-dark)" font-size="12" font-weight="800" font-family="JetBrains Mono, monospace">Live</text>
+
+                <rect x="210" y="54" width="76" height="44" rx="9" fill="rgba(99,102,241,0.12)" stroke="rgba(99,102,241,0.32)"/>
+                <text x="220" y="72" fill="#4f46e5" font-size="8" font-weight="600" font-family="Plus Jakarta Sans, sans-serif">Auth Roles</text>
+                <text x="220" y="88" style="fill:var(--svg-text-dark)" font-size="11" font-weight="800" font-family="JetBrains Mono, monospace">JWT</text>
+
+                <rect x="34" y="110" width="252" height="38" rx="8" style="fill:var(--svg-row-bg)"/>
+                <rect x="46" y="122" width="78" height="6" rx="3" style="fill:var(--svg-bar-1)"/>
+                <rect x="46" y="133" width="120" height="5" rx="2.5" style="fill:var(--svg-bar-2)"/>
+                <rect x="224" y="121" width="50" height="16" rx="8" fill="#10b981"/>
+                <text x="249" y="132" text-anchor="middle" fill="#ffffff" font-size="7.5" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">Cached</text>
+              </svg>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="badge badge-emerald">Full Stack</span>
+                <span class="meta-tag">SQL + Redis</span>
+              </div>
+              <h3 class="project-title">Grocery Shop Management</h3>
+              <p class="project-desc">
+                End-to-end shop management with inventory tracking, user roles, billing, and real-time order updates — secured with JWT and optimized with Redis.
+              </p>
+              <div class="tech-tags">
+                <span class="tech-tag">ASP.NET Core</span>
+                <span class="tech-tag">EF Core</span>
+                <span class="tech-tag">Angular</span>
+                <span class="tech-tag">SQL Server</span>
+              </div>
+              <div class="project-footer">
+                <a href="#contact" class="btn btn-sm btn-secondary">
+                  <i class="fas fa-envelope" aria-hidden="true"></i>
+                  <span>Request Demo / Repo</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4: Real-time Chat App -->
+          <article class="project-card extra-project is-hidden liquid-card" data-category="fullstack">
+            <div class="project-media project-media-svg preview-cyan">
+              <svg viewBox="0 0 320 180" role="img" aria-label="SignalR real-time messaging preview">
+                <rect x="34" y="24" width="166" height="36" rx="14" style="fill:var(--svg-node-bg);stroke:rgba(6,182,212,0.45)"/>
+                <rect x="48" y="37" width="110" height="8" rx="4" style="fill:var(--svg-bar-1)"/>
+
+                <rect x="120" y="72" width="166" height="36" rx="14" fill="#2563eb"/>
+                <rect x="136" y="85" width="124" height="8" rx="4" fill="#dbeafe"/>
+
+                <rect x="34" y="120" width="142" height="36" rx="14" style="fill:var(--svg-node-bg);stroke:rgba(6,182,212,0.45)"/>
+                <circle cx="52" cy="138" r="4" fill="#06b6d4"/>
+                <circle cx="66" cy="138" r="4" fill="#06b6d4" opacity="0.6"/>
+                <circle cx="80" cy="138" r="4" fill="#06b6d4" opacity="0.35"/>
+                <text x="102" y="141" style="fill:var(--svg-text-muted)" font-size="8.5" font-weight="600" font-family="JetBrains Mono, monospace">SignalR Hub</text>
+              </svg>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="badge badge-emerald">Full Stack</span>
+                <span class="meta-tag">Real-Time</span>
+              </div>
+              <h3 class="project-title">Real-time Chat App</h3>
+              <p class="project-desc">
+                Group messaging with real-time delivery via SignalR, user authentication, and a clean responsive interface across desktop and mobile.
+              </p>
+              <div class="tech-tags">
+                <span class="tech-tag">ASP.NET Core</span>
+                <span class="tech-tag">SignalR</span>
+                <span class="tech-tag">Bootstrap</span>
+              </div>
+              <div class="project-footer">
+                <a href="#contact" class="btn btn-sm btn-secondary">
+                  <i class="fas fa-envelope" aria-hidden="true"></i>
+                  <span>Request Demo / Repo</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 5: Portfolio CMS -->
+          <article class="project-card extra-project is-hidden liquid-card" data-category="fullstack">
+            <div class="project-media project-media-svg preview-indigo">
+              <svg viewBox="0 0 320 180" role="img" aria-label="Portfolio CMS admin panel preview">
+                <rect x="20" y="18" width="76" height="144" rx="12" fill="#4f46e5"/>
+                <rect x="34" y="38" width="48" height="8" rx="4" fill="#e0e7ff"/>
+                <rect x="34" y="58" width="38" height="6" rx="3" fill="#c7d2fe" opacity="0.75"/>
+                <rect x="34" y="74" width="44" height="6" rx="3" fill="#c7d2fe" opacity="0.75"/>
+                <rect x="34" y="90" width="36" height="6" rx="3" fill="#c7d2fe" opacity="0.75"/>
+
+                <rect x="108" y="18" width="192" height="64" rx="12" style="fill:var(--svg-node-bg);stroke:rgba(99,102,241,0.4)"/>
+                <rect x="124" y="34" width="90" height="8" rx="4" style="fill:var(--svg-text-dark)"/>
+                <rect x="124" y="50" width="150" height="6" rx="3" style="fill:var(--svg-bar-1)"/>
+                <rect x="124" y="62" width="110" height="6" rx="3" style="fill:var(--svg-bar-2)"/>
+
+                <rect x="108" y="94" width="90" height="68" rx="12" style="fill:var(--svg-node-bg);stroke:rgba(99,102,241,0.4)"/>
+                <rect x="124" y="112" width="58" height="8" rx="4" fill="#6366f1"/>
+                <rect x="124" y="128" width="44" height="18" rx="6" fill="rgba(99,102,241,0.18)"/>
+
+                <rect x="210" y="94" width="90" height="68" rx="12" style="fill:var(--svg-node-bg);stroke:rgba(99,102,241,0.4)"/>
+                <rect x="226" y="112" width="58" height="8" rx="4" fill="#10b981"/>
+                <rect x="226" y="128" width="44" height="18" rx="6" fill="rgba(16,185,129,0.18)"/>
+              </svg>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="badge badge-emerald">Full Stack</span>
+                <span class="meta-tag">CMS</span>
+              </div>
+              <h3 class="project-title">Portfolio CMS</h3>
+              <p class="project-desc">
+                Custom content management system for updating portfolio projects and metadata — built with Razor Pages, EF Core, and an admin dashboard.
+              </p>
+              <div class="tech-tags">
+                <span class="tech-tag">.NET Core</span>
+                <span class="tech-tag">Razor Pages</span>
+                <span class="tech-tag">EF Core</span>
+              </div>
+              <div class="project-footer">
+                <a href="#contact" class="btn btn-sm btn-secondary">
+                  <i class="fas fa-envelope" aria-hidden="true"></i>
+                  <span>Request Demo / Repo</span>
+                </a>
+              </div>
+            </div>
+          </article>
         </div>
 
-        <!-- Hero Copy -->
-        <div class="order-2 text-center lg:order-1 lg:col-span-7 lg:text-left">
-          <div class="liquid-pill mb-5 inline-flex items-center gap-2.5 rounded-full px-4 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200 sm:text-sm">
-            <span class="relative flex h-2.5 w-2.5" aria-hidden="true">
-              <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75"></span>
-              <span class="relative inline-flex h-2.5 w-2.5 rounded-full bg-emerald-500"></span>
-            </span>
-            <span>Available for Freelance Work</span>
-          </div>
+        <div id="projectsEmptyState" class="hidden liquid-glass empty-state">
+          <p>No projects match this filter yet.</p>
+          <button type="button" id="resetFilterBtn" class="btn btn-sm btn-secondary">Show All Projects</button>
+        </div>
 
-          <h1 class="text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white sm:text-5xl lg:text-[3.5rem] lg:leading-[1.08]">
-            Hi, I'm
-            <span class="bg-gradient-to-r from-brand-600 via-indigo-600 to-sky-600 bg-clip-text text-transparent dark:from-brand-400 dark:via-indigo-300 dark:to-sky-300">Nabin Tiwari</span>
-          </h1>
+        <div class="projects-more">
+          <button type="button" id="toggleProjectsBtn" aria-expanded="false" aria-controls="projectsGrid" class="btn btn-secondary">
+            <i id="toggleProjectsIcon" class="fas fa-plus" aria-hidden="true"></i>
+            <span id="toggleProjectsLabel">Show More Projects (2)</span>
+          </button>
+        </div>
+      </div>
+    </section>
 
-          <p class="mt-3 font-mono text-xs font-medium uppercase tracking-[0.14em] text-brand-700 dark:text-brand-300 sm:mt-4 sm:text-sm">
-            Full Stack Developer · Cloud · Gen AI
-          </p>
+    <!-- ================================================================
+         ABOUT SECTION
+         ================================================================ -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="about-grid">
+          <div class="reveal-item about-copy">
+            <p class="eyebrow">About</p>
+            <h2 class="section-title">Developer · Freelancer · Builder</h2>
+            <p class="about-lead">
+              I'm a full stack developer with hands-on experience in both Java and .NET ecosystems.
+              I design and build scalable backend APIs, cloud-native services on Azure, and responsive
+              frontends with Angular — from concept through deployment.
+            </p>
+            <p class="about-lead">
+              I actively pair with Gen AI tools — Claude and GitHub Copilot — not just for autocomplete,
+              but as practical engineering partners for architecture exploration, code reviews, and building
+              AI-powered product features.
+            </p>
 
-          <p class="mx-auto mt-5 max-w-2xl text-base leading-relaxed text-slate-600 dark:text-slate-300 sm:text-lg lg:mx-0">
-            I build production-ready applications using .NET and Angular — deployed on Azure Cloud.
-            I integrate Gen AI tools like Claude and GitHub Copilot into real workflows, focusing on clean
-            architecture, developer experience, and reliable delivery.
-          </p>
-
-          <!-- Stack Chips -->
-          <div class="mt-6 flex flex-wrap items-center justify-center gap-2 lg:justify-start" aria-label="Core technologies">
-            <span class="liquid-pill inline-flex items-center gap-1.5 rounded-full px-3.5 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200"><i class="fab fa-microsoft text-brand-600 dark:text-brand-400" aria-hidden="true"></i>.NET</span>
-            <span class="liquid-pill inline-flex items-center gap-1.5 rounded-full px-3.5 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200"><i class="fab fa-angular text-brand-600 dark:text-brand-400" aria-hidden="true"></i>Angular</span>
-            <span class="liquid-pill inline-flex items-center gap-1.5 rounded-full px-3.5 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200"><i class="fas fa-cloud text-brand-600 dark:text-brand-400" aria-hidden="true"></i>Azure</span>
-            <span class="liquid-pill inline-flex items-center gap-1.5 rounded-full px-3.5 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200"><i class="fas fa-wand-magic-sparkles text-brand-600 dark:text-brand-400" aria-hidden="true"></i>Gen AI</span>
-          </div>
-
-          <!-- Primary Actions (Full-width stacked on tiny mobile) -->
-          <div class="mt-7 flex flex-col gap-3 sm:flex-row sm:justify-center lg:justify-start">
-            <a href="#contact" class="liquid-btn-primary inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-full px-7 text-sm font-semibold sm:w-auto sm:text-base">
-              <i class="fas fa-paper-plane text-xs" aria-hidden="true"></i>
-              <span>Hire Me</span>
-            </a>
-            <a href="#projects" class="liquid-btn-secondary inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-full px-7 text-sm font-semibold sm:w-auto sm:text-base">
-              <span>View Projects</span>
-              <i class="fas fa-arrow-down text-xs" aria-hidden="true"></i>
-            </a>
-          </div>
-
-          <!-- Glass Stats Bar -->
-          <div class="liquid-glass mx-auto mt-8 grid max-w-lg grid-cols-3 divide-x divide-slate-300/45 dark:divide-white/10 rounded-3xl p-4 sm:p-5 lg:mx-0">
-            <div class="px-2">
-              <div class="stat-counter text-2xl font-extrabold tracking-tight tabular-nums text-slate-900 dark:text-white sm:text-3xl" data-count-target="1" data-count-suffix="+">1+</div>
-              <div class="mt-0.5 text-[11px] font-medium text-slate-600 dark:text-slate-400 sm:text-xs">Years Exp.</div>
+            <div class="capabilities-grid">
+              <div class="liquid-card cap-card">
+                <span class="icon-box icon-box-blue"><i class="fas fa-code" aria-hidden="true"></i></span>
+                <div>
+                  <h3>Full Stack Dev</h3>
+                  <p>Java · .NET · Angular</p>
+                </div>
+              </div>
+              <div class="liquid-card cap-card">
+                <span class="icon-box icon-box-indigo"><i class="fas fa-cloud" aria-hidden="true"></i></span>
+                <div>
+                  <h3>Cloud Engineering</h3>
+                  <p>Azure · Azure DevOps · Microservices</p>
+                </div>
+              </div>
+              <div class="liquid-card cap-card">
+                <span class="icon-box icon-box-cyan"><i class="fas fa-wand-magic-sparkles" aria-hidden="true"></i></span>
+                <div>
+                  <h3>Gen AI Integration</h3>
+                  <p>Claude · Gemini · Cursor · OpenAI</p>
+                </div>
+              </div>
+              <div class="liquid-card cap-card">
+                <span class="icon-box icon-box-emerald"><i class="fas fa-briefcase" aria-hidden="true"></i></span>
+                <div>
+                  <h3>Freelance Projects</h3>
+                  <p>Available for remote collaboration</p>
+                </div>
+              </div>
             </div>
-            <div class="px-2">
-              <div class="stat-counter text-2xl font-extrabold tracking-tight tabular-nums text-slate-900 dark:text-white sm:text-3xl" data-count-target="10" data-count-suffix="+">10+</div>
-              <div class="mt-0.5 text-[11px] font-medium text-slate-600 dark:text-slate-400 sm:text-xs">Projects</div>
+          </div>
+
+          <aside class="reveal-item liquid-glass details-card">
+            <h3 class="details-heading">Quick Details</h3>
+            <dl class="details-list">
+              <div class="details-row">
+                <dt>Name</dt>
+                <dd>Nabin Tiwari</dd>
+              </div>
+              <div class="details-row">
+                <dt>Role</dt>
+                <dd>Junior .NET Developer</dd>
+              </div>
+              <div class="details-row">
+                <dt>Experience</dt>
+                <dd>1+ Year</dd>
+              </div>
+              <div class="details-row">
+                <dt>Location</dt>
+                <dd>Waling, Syangja — Nepal</dd>
+              </div>
+              <div class="details-row">
+                <dt>Email</dt>
+                <dd class="email-inline">
+                  <a href="mailto:nabintywari111@gmail.com">nabintywari111@gmail.com</a>
+                  <button type="button" data-copy="nabintywari111@gmail.com" aria-label="Copy email address" class="icon-btn icon-btn-sm liquid-pill">
+                    <i class="far fa-copy" aria-hidden="true"></i>
+                  </button>
+                </dd>
+              </div>
+            </dl>
+
+            <div class="details-actions">
+              <a href="mailto:nabintywari111@gmail.com?subject=Resume%20%2F%20CV%20Request" class="btn btn-primary">
+                <i class="fas fa-file-arrow-down" aria-hidden="true"></i>
+                <span>Request CV</span>
+              </a>
+              <a href="#contact" class="btn btn-secondary">
+                <i class="fas fa-comments" aria-hidden="true"></i>
+                <span>Let's Talk</span>
+              </a>
             </div>
-            <div class="px-2">
-              <div class="stat-counter text-2xl font-extrabold tracking-tight tabular-nums text-slate-900 dark:text-white sm:text-3xl" data-count-target="10" data-count-suffix="+">10+</div>
-              <div class="mt-0.5 text-[11px] font-medium text-slate-600 dark:text-slate-400 sm:text-xs">Tech Stacks</div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         SKILLS SECTION
+         ================================================================ -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="reveal-item">
+          <p class="eyebrow">Capabilities</p>
+          <h2 class="section-title">Technical Stack</h2>
+          <p class="section-subtitle">
+            Tools, frameworks, and platforms I use to ship maintainable full-stack, desktop, and cloud software.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="reveal-item liquid-card skill-card">
+            <div class="skill-card-head">
+              <span class="icon-box icon-box-blue"><i class="fas fa-server" aria-hidden="true"></i></span>
+              <h3>Backend &amp; APIs</h3>
+            </div>
+            <div class="skill-pills">
+              <span class="liquid-pill skill-pill">C# / .NET Core</span>
+              <span class="liquid-pill skill-pill">ASP.NET Core Web API</span>
+              <span class="liquid-pill skill-pill">Java</span>
+              <span class="liquid-pill skill-pill">Python</span>
+              <span class="liquid-pill skill-pill">Entity Framework Core</span>
+              <span class="liquid-pill skill-pill">Ocelot Gateway</span>
+              <span class="liquid-pill skill-pill">SignalR</span>
+              <span class="liquid-pill skill-pill">Razor Pages</span>
+              <span class="liquid-pill skill-pill">WPF</span>
+              <span class="liquid-pill skill-pill">Ocean</span>
+              <span class="liquid-pill skill-pill">Petrel</span>
+            </div>
+          </div>
+
+          <div class="reveal-item liquid-card skill-card">
+            <div class="skill-card-head">
+              <span class="icon-box icon-box-indigo"><i class="fas fa-layer-group" aria-hidden="true"></i></span>
+              <h3>Frontend</h3>
+            </div>
+            <div class="skill-pills">
+              <span class="liquid-pill skill-pill">Angular</span>
+              <span class="liquid-pill skill-pill">TypeScript</span>
+              <span class="liquid-pill skill-pill">JavaScript (ES6+)</span>
+              <span class="liquid-pill skill-pill">HTML5 / CSS3</span>
+              <span class="liquid-pill skill-pill">Tailwind CSS</span>
+              <span class="liquid-pill skill-pill">Bootstrap</span>
+            </div>
+          </div>
+
+          <div class="reveal-item liquid-card skill-card">
+            <div class="skill-card-head">
+              <span class="icon-box icon-box-sky"><i class="fas fa-cloud" aria-hidden="true"></i></span>
+              <h3>Cloud &amp; Architecture</h3>
+            </div>
+            <div class="skill-pills">
+              <span class="liquid-pill skill-pill">Microsoft Azure</span>
+              <span class="liquid-pill skill-pill">Azure DevOps</span>
+              <span class="liquid-pill skill-pill">DevOps</span>
+              <span class="liquid-pill skill-pill">Microservices</span>
+              <span class="liquid-pill skill-pill">REST API Design</span>
+              <span class="liquid-pill skill-pill">JWT Auth</span>
+              <span class="liquid-pill skill-pill">CI/CD</span>
+            </div>
+          </div>
+
+          <div class="reveal-item liquid-card skill-card">
+            <div class="skill-card-head">
+              <span class="icon-box icon-box-violet"><i class="fas fa-wand-magic-sparkles" aria-hidden="true"></i></span>
+              <h3>Gen AI &amp; Tooling</h3>
+            </div>
+            <div class="skill-pills">
+              <span class="liquid-pill skill-pill">Azure OpenAI</span>
+              <span class="liquid-pill skill-pill">Semantic Kernel</span>
+              <span class="liquid-pill skill-pill">Claude</span>
+              <span class="liquid-pill skill-pill">Gemini</span>
+              <span class="liquid-pill skill-pill">Cursor</span>
+              <span class="liquid-pill skill-pill">Antigravity</span>
+              <span class="liquid-pill skill-pill">GitHub Copilot</span>
+            </div>
+          </div>
+
+          <div class="reveal-item liquid-card skill-card skill-card-wide">
+            <div class="skill-card-head">
+              <span class="icon-box icon-box-emerald"><i class="fas fa-database" aria-hidden="true"></i></span>
+              <h3>Data, Quality &amp; Security Tooling</h3>
+            </div>
+            <div class="skill-pills">
+              <span class="liquid-pill skill-pill">SQL Server</span>
+              <span class="liquid-pill skill-pill">Redis Caching</span>
+              <span class="liquid-pill skill-pill">Git &amp; GitHub</span>
+              <span class="liquid-pill skill-pill">xUnit Testing</span>
+              <span class="liquid-pill skill-pill">SonarQube</span>
+              <span class="liquid-pill skill-pill">Mend</span>
+              <span class="liquid-pill skill-pill">Clean Architecture</span>
+              <span class="liquid-pill skill-pill">GitHub Actions</span>
             </div>
           </div>
         </div>
@@ -310,737 +720,230 @@
     </section>
 
     <!-- ================================================================
-         PROJECTS SECTION (Filter Toggle + Lazy Media + Graceful Fallbacks)
+         EXPERIENCE & EDUCATION
          ================================================================ -->
-    <section id="projects" class="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24">
-      <div class="reveal-item flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
-        <div>
-          <p class="font-mono text-xs font-medium uppercase tracking-[0.16em] text-brand-700 dark:text-brand-300">Selected Work</p>
-          <h2 class="mt-2 text-2xl font-extrabold tracking-tight text-slate-900 dark:text-white sm:text-4xl">Projects</h2>
-          <p class="mt-2 max-w-xl text-sm text-slate-600 dark:text-slate-300 sm:text-base">
-            Enterprise-inspired systems spanning Gen AI evaluation, distributed microservices, and full-stack web apps.
+    <section id="experience" class="section">
+      <div class="container container-narrow">
+        <div class="reveal-item timeline-head">
+          <p class="eyebrow">Journey</p>
+          <h2 class="section-title">Experience &amp; Education</h2>
+        </div>
+
+        <ol class="timeline">
+          <li class="reveal-item timeline-item">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="liquid-card timeline-card">
+              <div class="timeline-meta">
+                <span class="badge badge-blue">Work</span>
+                <time class="timeline-date">Aug 2025 — Present</time>
+              </div>
+              <h3>Junior .NET Developer</h3>
+              <p class="timeline-org">EPAM Systems</p>
+              <p>
+                Building and maintaining enterprise web applications with ASP.NET Core and Angular. Using GitHub Copilot and Claude to accelerate development and improve code quality.
+              </p>
+            </div>
+          </li>
+
+          <li class="reveal-item timeline-item">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="liquid-card timeline-card">
+              <div class="timeline-meta">
+                <span class="badge badge-sky">Internship</span>
+                <time class="timeline-date">Jan 2025 — Jun 2025</time>
+              </div>
+              <h3>Full Stack .NET Intern</h3>
+              <p class="timeline-org">EPAM Systems</p>
+              <p>
+                Developed RESTful APIs and Angular frontends. Gained hands-on experience with Entity Framework, Azure services, and microservices architecture.
+              </p>
+            </div>
+          </li>
+
+          <li class="reveal-item timeline-item">
+            <span class="timeline-dot timeline-dot-indigo" aria-hidden="true"></span>
+            <div class="liquid-card timeline-card">
+              <div class="timeline-meta">
+                <span class="badge badge-indigo">Education</span>
+                <time class="timeline-date">2021 — 2025</time>
+              </div>
+              <h3>B.Tech — Computer Science</h3>
+              <p class="timeline-org timeline-org-indigo">LNCT University, India</p>
+              <p>
+                Built a strong foundation in algorithms, OOP, databases, and system design. Shipped multiple full-stack projects while exploring cloud and AI technologies.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         CONTACT SECTION
+         ================================================================ -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="reveal-item">
+          <p class="eyebrow">Contact</p>
+          <h2 class="section-title">Get In Touch</h2>
+          <p class="section-subtitle">
+            Open to part-time roles, freelance projects, and collaborations. Let's build something reliable together.
           </p>
         </div>
 
-        <!-- Responsive Category Filter Toggles -->
-        <div role="tablist" aria-label="Filter projects by category" class="no-scrollbar flex items-center gap-2 overflow-x-auto pb-1">
-          <button type="button" role="tab" aria-selected="true" data-filter="all" class="filter-btn is-active liquid-pill inline-flex min-h-10 shrink-0 items-center rounded-full px-4 text-xs font-semibold text-slate-700 dark:text-slate-200 transition cursor-pointer sm:text-sm">All</button>
-          <button type="button" role="tab" aria-selected="false" data-filter="ai" class="filter-btn liquid-pill inline-flex min-h-10 shrink-0 items-center rounded-full px-4 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:text-brand-600 dark:hover:text-brand-300 transition cursor-pointer sm:text-sm">Gen AI</button>
-          <button type="button" role="tab" aria-selected="false" data-filter="cloud" class="filter-btn liquid-pill inline-flex min-h-10 shrink-0 items-center rounded-full px-4 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:text-brand-600 dark:hover:text-brand-300 transition cursor-pointer sm:text-sm">Cloud</button>
-          <button type="button" role="tab" aria-selected="false" data-filter="fullstack" class="filter-btn liquid-pill inline-flex min-h-10 shrink-0 items-center rounded-full px-4 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:text-brand-600 dark:hover:text-brand-300 transition cursor-pointer sm:text-sm">Full Stack</button>
-        </div>
-      </div>
-
-      <div id="projectsGrid" class="mt-8 grid gap-5 sm:mt-10 sm:grid-cols-2 lg:grid-cols-3 lg:gap-6">
-        <!-- Project 1: AI Resume Analyzer (Real Screenshot, Delayed Lazy Load) -->
-        <article class="project-card reveal-item liquid-card flex flex-col overflow-hidden rounded-3xl" data-category="ai">
-          <div class="lazy-media-wrap aspect-[16/10] w-full border-b border-slate-200/70 dark:border-white/10">
-            <img
-              src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 10'/%3E"
-              data-src="images/resume_analyzer.png"
-              alt="AI Resume Analyzer scoring dashboard screenshot"
-              width="640"
-              height="400"
-              loading="lazy"
-              decoding="async"
-              class="lazy-media h-full w-full object-cover object-top"
-            >
-            <div class="media-fallback h-full w-full flex-col items-center justify-center gap-2 bg-gradient-to-br from-indigo-50 to-sky-100 dark:from-indigo-950/60 dark:to-slate-900 p-4 text-center">
-              <i class="fas fa-file-lines text-2xl text-indigo-600 dark:text-indigo-400" aria-hidden="true"></i>
-              <span class="text-xs font-semibold text-slate-700 dark:text-slate-200">AI Resume Analyzer Preview</span>
-            </div>
-          </div>
-
-          <div class="flex flex-1 flex-col p-5 sm:p-6">
-            <div class="flex items-center justify-between gap-2">
-              <span class="inline-flex items-center rounded-full bg-indigo-500/10 px-2.5 py-1 text-[11px] font-semibold text-indigo-700 ring-1 ring-inset ring-indigo-500/20 dark:text-indigo-300 dark:ring-indigo-400/25">Gen AI</span>
-              <span class="font-mono text-[11px] text-emerald-700 dark:text-emerald-400 font-medium">Open Source</span>
-            </div>
-            <h3 class="mt-3 text-lg font-bold tracking-tight text-slate-900 dark:text-white">AI Resume Analyzer</h3>
-            <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
-              Compares resumes against job descriptions using Azure OpenAI and Semantic Kernel — generates match scores, flags missing skills, and suggests improvements.
-            </p>
-            <div class="mt-4 flex flex-wrap gap-1.5">
-              <span class="rounded-lg bg-slate-900/5 px-2.5 py-1 text-[11px] font-medium text-slate-700 dark:bg-white/10 dark:text-slate-200">ASP.NET Core</span>
-              <span class="rounded-lg bg-slate-900/5 px-2.5 py-1 text-[11px] font-medium text-slate-700 dark:bg-white/10 dark:text-slate-200">Semantic Kernel</span>
-              <span class="rounded-lg bg-slate-900/5 px-2.5 py-1 text-[11px] font-medium text-slate-700 dark:bg-white/10 dark:text-slate-200">Azure OpenAI</span>
-              <span class="rounded-lg bg-slate-900/5 px-2.5 py-1 text-[11px] font-medium text-slate-700 dark:bg-white/10 dark:text-slate-200">Angular</span>
-            </div>
-            <div class="mt-5 flex items-center gap-2 border-t border-slate-300/40 dark:border-white/10 pt-4">
-              <a href="https://github.com/tywarinabin/Resume-Evaluator" target="_blank" rel="noopener noreferrer" class="liquid-btn-secondary inline-flex min-h-10 items-center gap-2 rounded-full px-4 text-xs font-semibold">
-                <i class="fab fa-github" aria-hidden="true"></i>
-                <span>View Code</span>
-                <i class="fas fa-arrow-up-right-from-square text-[10px] opacity-70" aria-hidden="true"></i>
-              </a>
-            </div>
-          </div>
-        </article>
-
-        <!-- Project 2: Restaurant Management System (Clean Vector Architecture Preview) -->
-        <article class="project-card reveal-item liquid-card flex flex-col overflow-hidden rounded-3xl" data-category="cloud">
-          <div class="aspect-[16/10] w-full border-b border-slate-200/70 dark:border-white/10 bg-gradient-to-br from-sky-50 via-blue-50 to-indigo-100/80 dark:from-slate-900 dark:via-blue-950/50 dark:to-indigo-950/60 p-4 flex items-center justify-center">
-            <svg viewBox="0 0 320 180" class="h-full w-full" role="img" aria-label="Microservices gateway architecture preview for Restaurant Management System">
-              <rect x="18" y="24" width="76" height="44" rx="10" class="fill-white/80 dark:fill-slate-800/80 stroke-blue-400/50" stroke-width="1.5"/>
-              <text x="56" y="43" text-anchor="middle" class="fill-slate-700 dark:fill-slate-200" font-size="9" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">Angular UI</text>
-              <text x="56" y="56" text-anchor="middle" class="fill-slate-500 dark:fill-slate-400" font-size="7.5" font-family="JetBrains Mono, monospace">JWT Client</text>
-
-              <line x1="94" y1="46" x2="122" y2="46" stroke="#3b82f6" stroke-width="1.8" stroke-dasharray="3 3"/>
-
-              <rect x="122" y="18" width="78" height="56" rx="12" class="fill-blue-600/90 dark:fill-blue-500/80"/>
-              <text x="161" y="43" text-anchor="middle" fill="#ffffff" font-size="9.5" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">Ocelot</text>
-              <text x="161" y="56" text-anchor="middle" fill="#dbeafe" font-size="7.5" font-family="JetBrains Mono, monospace">API Gateway</text>
-
-              <path d="M161 74 L161 95 M68 95 L254 95 M68 95 L68 110 M161 95 L161 110 M254 95 L254 110" stroke="#6366f1" stroke-width="1.6" fill="none"/>
-
-              <rect x="28" y="110" width="80" height="46" rx="10" class="fill-white/85 dark:fill-slate-800/85 stroke-indigo-400/45" stroke-width="1.5"/>
-              <text x="68" y="131" text-anchor="middle" class="fill-slate-800 dark:fill-slate-100" font-size="9" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">Menu API</text>
-              <text x="68" y="144" text-anchor="middle" class="fill-slate-500 dark:fill-slate-400" font-size="7" font-family="JetBrains Mono, monospace">Redis Cache</text>
-
-              <rect x="121" y="110" width="80" height="46" rx="10" class="fill-white/85 dark:fill-slate-800/85 stroke-indigo-400/45" stroke-width="1.5"/>
-              <text x="161" y="131" text-anchor="middle" class="fill-slate-800 dark:fill-slate-100" font-size="9" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">Orders API</text>
-              <text x="161" y="144" text-anchor="middle" class="fill-slate-500 dark:fill-slate-400" font-size="7" font-family="JetBrains Mono, monospace">Kitchen Sync</text>
-
-              <rect x="214" y="110" width="80" height="46" rx="10" class="fill-white/85 dark:fill-slate-800/85 stroke-indigo-400/45" stroke-width="1.5"/>
-              <text x="254" y="131" text-anchor="middle" class="fill-slate-800 dark:fill-slate-100" font-size="9" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">Billing API</text>
-              <text x="254" y="144" text-anchor="middle" class="fill-slate-500 dark:fill-slate-400" font-size="7" font-family="JetBrains Mono, monospace">SQL Server</text>
-            </svg>
-          </div>
-
-          <div class="flex flex-1 flex-col p-5 sm:p-6">
-            <div class="flex items-center justify-between gap-2">
-              <span class="inline-flex items-center rounded-full bg-blue-500/10 px-2.5 py-1 text-[11px] font-semibold text-blue-700 ring-1 ring-inset ring-blue-500/20 dark:text-blue-300 dark:ring-blue-400/25">Cloud · Microservices</span>
-              <span class="font-mono text-[11px] text-slate-500 dark:text-slate-400">.NET 8</span>
-            </div>
-            <h3 class="mt-3 text-lg font-bold tracking-tight text-slate-900 dark:text-white">Restaurant Management System</h3>
-            <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
-              Microservice-based platform for menu, orders, billing, and kitchen coordination — built with Ocelot API Gateway, Redis caching, and JWT auth.
-            </p>
-            <div class="mt-4 flex flex-wrap gap-1.5">
-              <span class="rounded-lg bg-slate-900/5 px-2.5 py-1 text-[11px] font-medium text-slate-700 dark:bg-white/10 dark:text-slate-200">.NET 8</span>
-              <span class="rounded-lg bg-slate-900/5 px-2.5 py-1 text-[11px] font-medium text-slate-700 dark:bg-white/10 dark:text-slate-200">Ocelot Gateway</span>
-              <span class="rounded-lg bg-slate-900/5 px-2.5 py-1 text-[11px] font-medium text-slate-700 dark:bg-white/10 dark:text-slate-200">Redis</span>
-              <span class="rounded-lg bg-slate-900/5 px-2.5 py-1 text-[11px] font-medium text-slate-700 dark:bg-white/10 dark:text-slate-200">xUnit</span>
-            </div>
-            <div class="mt-5 flex items-center gap-2 border-t border-slate-300/40 dark:border-white/10 pt-4">
-              <a href="#contact" class="liquid-btn-secondary inline-flex min-h-10 items-center gap-2 rounded-full px-4 text-xs font-semibold">
-                <i class="fas fa-envelope" aria-hidden="true"></i>
-                <span>Request Demo / Repo</span>
-              </a>
-            </div>
-          </div>
-        </article>
-
-        <!-- Project 3: Grocery Shop Management -->
-        <article class="project-card reveal-item liquid-card flex flex-col overflow-hidden rounded-3xl" data-category="fullstack">
-          <div class="aspect-[16/10] w-full border-b border-slate-200/70 dark:border-white/10 bg-gradient-to-br from-emerald-50 via-teal-50 to-sky-100/80 dark:from-slate-900 dark:via-emerald-950/35 dark:to-slate-900 p-4 flex items-center justify-center">
-            <svg viewBox="0 0 320 180" class="h-full w-full" role="img" aria-label="Inventory and billing dashboard preview for Grocery Shop Management">
-              <rect x="20" y="18" width="280" height="144" rx="14" class="fill-white/80 dark:fill-slate-800/80 stroke-emerald-400/40" stroke-width="1.5"/>
-              <circle cx="38" cy="34" r="4" fill="#ef4444" opacity="0.7"/>
-              <circle cx="52" cy="34" r="4" fill="#f59e0b" opacity="0.7"/>
-              <circle cx="66" cy="34" r="4" fill="#10b981" opacity="0.8"/>
-              <rect x="86" y="30" width="120" height="8" rx="4" class="fill-slate-200 dark:fill-slate-700"/>
-
-              <rect x="34" y="54" width="76" height="44" rx="9" class="fill-emerald-500/12 stroke-emerald-500/30"/>
-              <text x="44" y="72" class="fill-emerald-700 dark:fill-emerald-300" font-size="8" font-weight="600" font-family="Plus Jakarta Sans, sans-serif">Inventory</text>
-              <text x="44" y="88" class="fill-slate-800 dark:fill-white" font-size="12" font-weight="800" font-family="JetBrains Mono, monospace">1,248</text>
-
-              <rect x="122" y="54" width="76" height="44" rx="9" class="fill-blue-500/12 stroke-blue-500/30"/>
-              <text x="132" y="72" class="fill-blue-700 dark:fill-blue-300" font-size="8" font-weight="600" font-family="Plus Jakarta Sans, sans-serif">Orders</text>
-              <text x="132" y="88" class="fill-slate-800 dark:fill-white" font-size="12" font-weight="800" font-family="JetBrains Mono, monospace">Live</text>
-
-              <rect x="210" y="54" width="76" height="44" rx="9" class="fill-indigo-500/12 stroke-indigo-500/30"/>
-              <text x="220" y="72" class="fill-indigo-700 dark:fill-indigo-300" font-size="8" font-weight="600" font-family="Plus Jakarta Sans, sans-serif">Auth Roles</text>
-              <text x="220" y="88" class="fill-slate-800 dark:fill-white" font-size="11" font-weight="800" font-family="JetBrains Mono, monospace">JWT</text>
-
-              <rect x="34" y="110" width="252" height="38" rx="8" class="fill-slate-100/90 dark:fill-slate-900/60"/>
-              <rect x="46" y="122" width="78" height="6" rx="3" class="fill-slate-300 dark:fill-slate-600"/>
-              <rect x="46" y="133" width="120" height="5" rx="2.5" class="fill-slate-200 dark:fill-slate-700"/>
-              <rect x="224" y="121" width="50" height="16" rx="8" class="fill-emerald-500/85"/>
-              <text x="249" y="132" text-anchor="middle" fill="#fff" font-size="7.5" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">Cached</text>
-            </svg>
-          </div>
-
-          <div class="flex flex-1 flex-col p-5 sm:p-6">
-            <div class="flex items-center justify-between gap-2">
-              <span class="inline-flex items-center rounded-full bg-emerald-500/10 px-2.5 py-1 text-[11px] font-semibold text-emerald-700 ring-1 ring-inset ring-emerald-500/20 dark:text-emerald-300 dark:ring-emerald-400/25">Full Stack</span>
-              <span class="font-mono text-[11px] text-slate-500 dark:text-slate-400">SQL + Redis</span>
-            </div>
-            <h3 class="mt-3 text-lg font-bold tracking-tight text-slate-900 dark:text-white">Grocery Shop Management</h3>
-            <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
-              End-to-end shop management with inventory tracking, user roles, billing, and real-time order updates — secured with JWT and optimized with Redis.
-            </p>
-            <div class="mt-4 flex flex-wrap gap-1.5">
-              <span class="rounded-lg bg-slate-900/5 px-2.5 py-1 text-[11px] font-medium text-slate-700 dark:bg-white/10 dark:text-slate-200">ASP.NET Core</span>
-              <span class="rounded-lg bg-slate-900/5 px-2.5 py-1 text-[11px] font-medium text-slate-700 dark:bg-white/10 dark:text-slate-200">EF Core</span>
-              <span class="rounded-lg bg-slate-900/5 px-2.5 py-1 text-[11px] font-medium text-slate-700 dark:bg-white/10 dark:text-slate-200">Angular</span>
-              <span class="rounded-lg bg-slate-900/5 px-2.5 py-1 text-[11px] font-medium text-slate-700 dark:bg-white/10 dark:text-slate-200">SQL Server</span>
-            </div>
-            <div class="mt-5 flex items-center gap-2 border-t border-slate-300/40 dark:border-white/10 pt-4">
-              <a href="#contact" class="liquid-btn-secondary inline-flex min-h-10 items-center gap-2 rounded-full px-4 text-xs font-semibold">
-                <i class="fas fa-envelope" aria-hidden="true"></i>
-                <span>Request Demo / Repo</span>
-              </a>
-            </div>
-          </div>
-        </article>
-
-        <!-- Project 4: Real-time Chat App (Expandable Extra) -->
-        <article class="project-card extra-project is-hidden liquid-card flex flex-col overflow-hidden rounded-3xl" data-category="fullstack">
-          <div class="aspect-[16/10] w-full border-b border-slate-200/70 dark:border-white/10 bg-gradient-to-br from-cyan-50 via-sky-50 to-blue-100/80 dark:from-slate-900 dark:via-cyan-950/35 dark:to-slate-900 p-4 flex items-center justify-center">
-            <svg viewBox="0 0 320 180" class="h-full w-full" role="img" aria-label="SignalR real-time messaging preview">
-              <rect x="34" y="24" width="166" height="36" rx="14" class="fill-white/85 dark:fill-slate-800/85 stroke-cyan-400/45"/>
-              <rect x="48" y="37" width="110" height="8" rx="4" class="fill-slate-300 dark:fill-slate-600"/>
-
-              <rect x="120" y="72" width="166" height="36" rx="14" class="fill-blue-600/90 dark:fill-blue-500/80"/>
-              <rect x="136" y="85" width="124" height="8" rx="4" fill="#dbeafe"/>
-
-              <rect x="34" y="120" width="142" height="36" rx="14" class="fill-white/85 dark:fill-slate-800/85 stroke-cyan-400/45"/>
-              <circle cx="52" cy="138" r="4" fill="#06b6d4"/>
-              <circle cx="66" cy="138" r="4" fill="#06b6d4" opacity="0.6"/>
-              <circle cx="80" cy="138" r="4" fill="#06b6d4" opacity="0.35"/>
-              <text x="102" y="141" class="fill-slate-500 dark:fill-slate-300" font-size="8.5" font-weight="600" font-family="JetBrains Mono, monospace">SignalR Hub</text>
-            </svg>
-          </div>
-
-          <div class="flex flex-1 flex-col p-5 sm:p-6">
-            <div class="flex items-center justify-between gap-2">
-              <span class="inline-flex items-center rounded-full bg-emerald-500/10 px-2.5 py-1 text-[11px] font-semibold text-emerald-700 ring-1 ring-inset ring-emerald-500/20 dark:text-emerald-300 dark:ring-emerald-400/25">Full Stack</span>
-              <span class="font-mono text-[11px] text-slate-500 dark:text-slate-400">Real-Time</span>
-            </div>
-            <h3 class="mt-3 text-lg font-bold tracking-tight text-slate-900 dark:text-white">Real-time Chat App</h3>
-            <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
-              Group messaging with real-time delivery via SignalR, user authentication, and a clean responsive interface across desktop and mobile.
-            </p>
-            <div class="mt-4 flex flex-wrap gap-1.5">
-              <span class="rounded-lg bg-slate-900/5 px-2.5 py-1 text-[11px] font-medium text-slate-700 dark:bg-white/10 dark:text-slate-200">ASP.NET Core</span>
-              <span class="rounded-lg bg-slate-900/5 px-2.5 py-1 text-[11px] font-medium text-slate-700 dark:bg-white/10 dark:text-slate-200">SignalR</span>
-              <span class="rounded-lg bg-slate-900/5 px-2.5 py-1 text-[11px] font-medium text-slate-700 dark:bg-white/10 dark:text-slate-200">Bootstrap</span>
-            </div>
-            <div class="mt-5 flex items-center gap-2 border-t border-slate-300/40 dark:border-white/10 pt-4">
-              <a href="#contact" class="liquid-btn-secondary inline-flex min-h-10 items-center gap-2 rounded-full px-4 text-xs font-semibold">
-                <i class="fas fa-envelope" aria-hidden="true"></i>
-                <span>Request Demo / Repo</span>
-              </a>
-            </div>
-          </div>
-        </article>
-
-        <!-- Project 5: Portfolio CMS (Expandable Extra) -->
-        <article class="project-card extra-project is-hidden liquid-card flex flex-col overflow-hidden rounded-3xl" data-category="fullstack">
-          <div class="aspect-[16/10] w-full border-b border-slate-200/70 dark:border-white/10 bg-gradient-to-br from-violet-50 via-indigo-50 to-slate-100 dark:from-slate-900 dark:via-indigo-950/40 dark:to-slate-900 p-4 flex items-center justify-center">
-            <svg viewBox="0 0 320 180" class="h-full w-full" role="img" aria-label="Portfolio CMS admin panel preview">
-              <rect x="20" y="18" width="76" height="144" rx="12" class="fill-indigo-600/90 dark:fill-indigo-500/70"/>
-              <rect x="34" y="38" width="48" height="8" rx="4" fill="#e0e7ff"/>
-              <rect x="34" y="58" width="38" height="6" rx="3" fill="#c7d2fe" opacity="0.7"/>
-              <rect x="34" y="74" width="44" height="6" rx="3" fill="#c7d2fe" opacity="0.7"/>
-              <rect x="34" y="90" width="36" height="6" rx="3" fill="#c7d2fe" opacity="0.7"/>
-
-              <rect x="108" y="18" width="192" height="64" rx="12" class="fill-white/85 dark:fill-slate-800/85 stroke-indigo-400/40"/>
-              <rect x="124" y="34" width="90" height="8" rx="4" class="fill-slate-700 dark:fill-slate-200"/>
-              <rect x="124" y="50" width="150" height="6" rx="3" class="fill-slate-300 dark:fill-slate-600"/>
-              <rect x="124" y="62" width="110" height="6" rx="3" class="fill-slate-200 dark:fill-slate-700"/>
-
-              <rect x="108" y="94" width="90" height="68" rx="12" class="fill-white/85 dark:fill-slate-800/85 stroke-indigo-400/40"/>
-              <rect x="124" y="112" width="58" height="8" rx="4" class="fill-indigo-500/70"/>
-              <rect x="124" y="128" width="44" height="18" rx="6" class="fill-indigo-100 dark:fill-indigo-900/50"/>
-
-              <rect x="210" y="94" width="90" height="68" rx="12" class="fill-white/85 dark:fill-slate-800/85 stroke-indigo-400/40"/>
-              <rect x="226" y="112" width="58" height="8" rx="4" class="fill-emerald-500/70"/>
-              <rect x="226" y="128" width="44" height="18" rx="6" class="fill-emerald-100 dark:fill-emerald-900/50"/>
-            </svg>
-          </div>
-
-          <div class="flex flex-1 flex-col p-5 sm:p-6">
-            <div class="flex items-center justify-between gap-2">
-              <span class="inline-flex items-center rounded-full bg-emerald-500/10 px-2.5 py-1 text-[11px] font-semibold text-emerald-700 ring-1 ring-inset ring-emerald-500/20 dark:text-emerald-300 dark:ring-emerald-400/25">Full Stack</span>
-              <span class="font-mono text-[11px] text-slate-500 dark:text-slate-400">CMS</span>
-            </div>
-            <h3 class="mt-3 text-lg font-bold tracking-tight text-slate-900 dark:text-white">Portfolio CMS</h3>
-            <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
-              Custom content management system for updating portfolio projects and metadata — built with Razor Pages, EF Core, and an admin dashboard.
-            </p>
-            <div class="mt-4 flex flex-wrap gap-1.5">
-              <span class="rounded-lg bg-slate-900/5 px-2.5 py-1 text-[11px] font-medium text-slate-700 dark:bg-white/10 dark:text-slate-200">.NET Core</span>
-              <span class="rounded-lg bg-slate-900/5 px-2.5 py-1 text-[11px] font-medium text-slate-700 dark:bg-white/10 dark:text-slate-200">Razor Pages</span>
-              <span class="rounded-lg bg-slate-900/5 px-2.5 py-1 text-[11px] font-medium text-slate-700 dark:bg-white/10 dark:text-slate-200">EF Core</span>
-            </div>
-            <div class="mt-5 flex items-center gap-2 border-t border-slate-300/40 dark:border-white/10 pt-4">
-              <a href="#contact" class="liquid-btn-secondary inline-flex min-h-10 items-center gap-2 rounded-full px-4 text-xs font-semibold">
-                <i class="fas fa-envelope" aria-hidden="true"></i>
-                <span>Request Demo / Repo</span>
-              </a>
-            </div>
-          </div>
-        </article>
-      </div>
-
-      <!-- Empty Filter State (Accessible Error/Info Fallback) -->
-      <div id="projectsEmptyState" class="hidden mt-8 liquid-glass rounded-3xl p-8 text-center">
-        <p class="text-sm font-semibold text-slate-700 dark:text-slate-200">No projects match this filter yet.</p>
-        <button type="button" id="resetFilterBtn" class="liquid-btn-secondary mt-4 inline-flex min-h-10 items-center rounded-full px-5 text-xs font-semibold cursor-pointer">Show All Projects</button>
-      </div>
-
-      <!-- Expand / Collapse Toggle -->
-      <div class="mt-8 flex justify-center">
-        <button type="button" id="toggleProjectsBtn" aria-expanded="false" aria-controls="projectsGrid" class="liquid-btn-secondary inline-flex min-h-11 items-center justify-center gap-2 rounded-full px-6 text-sm font-semibold cursor-pointer">
-          <i id="toggleProjectsIcon" class="fas fa-plus text-xs" aria-hidden="true"></i>
-          <span id="toggleProjectsLabel">Show More Projects (2)</span>
-        </button>
-      </div>
-    </section>
-
-    <!-- ================================================================
-         ABOUT SECTION (Clean Narrative + Capabilities + Quick Profile Card)
-         ================================================================ -->
-    <section id="about" class="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24">
-      <div class="grid gap-8 lg:grid-cols-12 lg:gap-10 items-start">
-        <div class="reveal-item lg:col-span-7">
-          <p class="font-mono text-xs font-medium uppercase tracking-[0.16em] text-brand-700 dark:text-brand-300">About</p>
-          <h2 class="mt-2 text-2xl font-extrabold tracking-tight text-slate-900 dark:text-white sm:text-4xl">Developer · Freelancer · Builder</h2>
-          <p class="mt-4 text-sm leading-relaxed text-slate-600 dark:text-slate-300 sm:text-base">
-            I'm a full stack developer with hands-on experience in both Java and .NET ecosystems.
-            I design and build scalable backend APIs, cloud-native services on Azure, and responsive
-            frontends with Angular — from concept through deployment.
-          </p>
-          <p class="mt-4 text-sm leading-relaxed text-slate-600 dark:text-slate-300 sm:text-base">
-            I actively pair with Gen AI tools — Claude and GitHub Copilot — not just for autocomplete,
-            but as practical engineering partners for architecture exploration, code reviews, and building
-            AI-powered product features.
-          </p>
-
-          <!-- Capability Cards -->
-          <div class="mt-7 grid gap-3 sm:grid-cols-2 sm:gap-4">
-            <div class="liquid-card flex items-start gap-3.5 rounded-2xl p-4">
-              <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-brand-500/10 text-brand-600 dark:text-brand-400">
-                <i class="fas fa-code" aria-hidden="true"></i>
-              </span>
-              <div>
-                <h3 class="text-sm font-bold text-slate-900 dark:text-white">Full Stack Dev</h3>
-                <p class="mt-0.5 text-xs text-slate-600 dark:text-slate-300">Java · .NET · Angular</p>
+        <div class="contact-grid">
+          <div class="reveal-item contact-cards">
+            <div class="liquid-card contact-card">
+              <div class="contact-card-main">
+                <span class="icon-box icon-box-blue"><i class="fas fa-location-dot" aria-hidden="true"></i></span>
+                <div class="contact-card-info">
+                  <h3>Location</h3>
+                  <p>Waling, Syangja — Nepal</p>
+                </div>
               </div>
             </div>
-            <div class="liquid-card flex items-start gap-3.5 rounded-2xl p-4">
-              <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-indigo-500/10 text-indigo-600 dark:text-indigo-400">
-                <i class="fas fa-cloud" aria-hidden="true"></i>
-              </span>
-              <div>
-                <h3 class="text-sm font-bold text-slate-900 dark:text-white">Cloud Engineering</h3>
-                <p class="mt-0.5 text-xs text-slate-600 dark:text-slate-300">Azure · CI/CD · Microservices</p>
+
+            <div class="liquid-card contact-card">
+              <div class="contact-card-main">
+                <span class="icon-box icon-box-blue"><i class="fas fa-envelope" aria-hidden="true"></i></span>
+                <div class="contact-card-info">
+                  <h3>Email</h3>
+                  <a href="mailto:nabintywari111@gmail.com">nabintywari111@gmail.com</a>
+                </div>
+              </div>
+              <button type="button" data-copy="nabintywari111@gmail.com" aria-label="Copy email address" class="icon-btn icon-btn-sm liquid-pill">
+                <i class="far fa-copy" aria-hidden="true"></i>
+              </button>
+            </div>
+
+            <div class="liquid-card contact-card">
+              <div class="contact-card-main">
+                <span class="icon-box icon-box-blue"><i class="fas fa-phone" aria-hidden="true"></i></span>
+                <div class="contact-card-info">
+                  <h3>Phone</h3>
+                  <a href="tel:+9779848244885">+977 9848244885</a>
+                </div>
               </div>
             </div>
-            <div class="liquid-card flex items-start gap-3.5 rounded-2xl p-4">
-              <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-cyan-500/10 text-cyan-700 dark:text-cyan-400">
-                <i class="fas fa-wand-magic-sparkles" aria-hidden="true"></i>
-              </span>
-              <div>
-                <h3 class="text-sm font-bold text-slate-900 dark:text-white">Gen AI Integration</h3>
-                <p class="mt-0.5 text-xs text-slate-600 dark:text-slate-300">Claude · Copilot · Azure OpenAI</p>
-              </div>
-            </div>
-            <div class="liquid-card flex items-start gap-3.5 rounded-2xl p-4">
-              <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-emerald-500/10 text-emerald-700 dark:text-emerald-400">
-                <i class="fas fa-briefcase" aria-hidden="true"></i>
-              </span>
-              <div>
-                <h3 class="text-sm font-bold text-slate-900 dark:text-white">Freelance Projects</h3>
-                <p class="mt-0.5 text-xs text-slate-600 dark:text-slate-300">Available for remote collaboration</p>
+
+            <div class="liquid-card contact-card">
+              <div class="contact-card-main">
+                <span class="icon-box icon-box-blue"><i class="fab fa-github" aria-hidden="true"></i></span>
+                <div class="contact-card-info">
+                  <h3>GitHub</h3>
+                  <a href="https://github.com/tywarinabin" target="_blank" rel="noopener noreferrer">github.com/tywarinabin</a>
+                </div>
               </div>
             </div>
           </div>
-        </div>
 
-        <!-- Profile Snapshot Liquid Glass Card -->
-        <aside class="reveal-item liquid-glass rounded-3xl p-6 sm:p-7 lg:col-span-5">
-          <h3 class="font-mono text-xs font-medium uppercase tracking-[0.14em] text-slate-500 dark:text-slate-400">Quick Details</h3>
-          <dl class="mt-5 divide-y divide-slate-300/40 dark:divide-white/10 text-sm">
-            <div class="flex flex-col gap-0.5 py-3 first:pt-0 sm:flex-row sm:items-center sm:justify-between">
-              <dt class="font-medium text-slate-500 dark:text-slate-400">Name</dt>
-              <dd class="font-semibold text-slate-900 dark:text-white">Nabin Tiwari</dd>
-            </div>
-            <div class="flex flex-col gap-0.5 py-3 sm:flex-row sm:items-center sm:justify-between">
-              <dt class="font-medium text-slate-500 dark:text-slate-400">Role</dt>
-              <dd class="font-semibold text-slate-900 dark:text-white">Junior .NET Developer</dd>
-            </div>
-            <div class="flex flex-col gap-0.5 py-3 sm:flex-row sm:items-center sm:justify-between">
-              <dt class="font-medium text-slate-500 dark:text-slate-400">Experience</dt>
-              <dd class="font-semibold text-slate-900 dark:text-white">1+ Year</dd>
-            </div>
-            <div class="flex flex-col gap-0.5 py-3 sm:flex-row sm:items-center sm:justify-between">
-              <dt class="font-medium text-slate-500 dark:text-slate-400">Location</dt>
-              <dd class="font-semibold text-slate-900 dark:text-white">Waling, Syangja — Nepal</dd>
-            </div>
-            <div class="flex flex-col gap-1 py-3 last:pb-0 sm:flex-row sm:items-center sm:justify-between">
-              <dt class="font-medium text-slate-500 dark:text-slate-400">Email</dt>
-              <dd class="flex items-center gap-2 min-w-0">
-                <a href="mailto:nabintywari111@gmail.com" class="truncate font-semibold text-brand-700 hover:underline dark:text-brand-300">nabintywari111@gmail.com</a>
-                <button type="button" data-copy="nabintywari111@gmail.com" aria-label="Copy email address" class="liquid-pill inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg text-slate-600 hover:text-brand-600 dark:text-slate-300 dark:hover:text-brand-300 transition cursor-pointer">
-                  <i class="far fa-copy text-xs" aria-hidden="true"></i>
-                </button>
-              </dd>
-            </div>
-          </dl>
-
-          <div class="mt-6 flex flex-col gap-2.5 sm:flex-row">
-            <a href="mailto:nabintywari111@gmail.com?subject=Resume%20%2F%20CV%20Request" class="liquid-btn-primary inline-flex min-h-11 flex-1 items-center justify-center gap-2 rounded-full px-5 text-sm font-semibold">
-              <i class="fas fa-file-arrow-down text-xs" aria-hidden="true"></i>
-              <span>Request CV</span>
-            </a>
-            <a href="#contact" class="liquid-btn-secondary inline-flex min-h-11 flex-1 items-center justify-center gap-2 rounded-full px-5 text-sm font-semibold">
-              <i class="fas fa-comments text-xs" aria-hidden="true"></i>
-              <span>Let's Talk</span>
-            </a>
-          </div>
-        </aside>
-      </div>
-    </section>
-
-    <!-- ================================================================
-         SKILLS SECTION (Structured Categories — Clean & Honest)
-         ================================================================ -->
-    <section id="skills" class="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24">
-      <div class="reveal-item">
-        <p class="font-mono text-xs font-medium uppercase tracking-[0.16em] text-brand-700 dark:text-brand-300">Capabilities</p>
-        <h2 class="mt-2 text-2xl font-extrabold tracking-tight text-slate-900 dark:text-white sm:text-4xl">Technical Stack</h2>
-        <p class="mt-2 max-w-xl text-sm text-slate-600 dark:text-slate-300 sm:text-base">
-          Tools, frameworks, and platforms I use to ship maintainable full-stack and cloud software.
-        </p>
-      </div>
-
-      <div class="mt-8 grid gap-4 sm:mt-10 sm:grid-cols-2 lg:grid-cols-3 lg:gap-5">
-        <div class="reveal-item liquid-card rounded-3xl p-5 sm:p-6">
-          <div class="flex items-center gap-3">
-            <span class="flex h-10 w-10 items-center justify-center rounded-xl bg-blue-500/10 text-blue-600 dark:text-blue-400">
-              <i class="fas fa-server" aria-hidden="true"></i>
-            </span>
-            <h3 class="text-base font-bold text-slate-900 dark:text-white">Backend &amp; APIs</h3>
-          </div>
-          <div class="mt-4 flex flex-wrap gap-2">
-            <span class="liquid-pill rounded-full px-3 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200">C# / .NET Core</span>
-            <span class="liquid-pill rounded-full px-3 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200">ASP.NET Core Web API</span>
-            <span class="liquid-pill rounded-full px-3 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200">Java</span>
-            <span class="liquid-pill rounded-full px-3 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200">Python</span>
-            <span class="liquid-pill rounded-full px-3 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200">Entity Framework Core</span>
-            <span class="liquid-pill rounded-full px-3 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200">Ocelot Gateway</span>
-            <span class="liquid-pill rounded-full px-3 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200">SignalR</span>
-            <span class="liquid-pill rounded-full px-3 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200">Razor Pages</span>
-            <span class="liquid-pill rounded-full px-3 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200">WPF</span>
-            <span class="liquid-pill rounded-full px-3 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200">Ocean</span>
-            <span class="liquid-pill rounded-full px-3 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200">Petrel</span>
-          </div>
-        </div>
-
-        <div class="reveal-item liquid-card rounded-3xl p-5 sm:p-6">
-          <div class="flex items-center gap-3">
-            <span class="flex h-10 w-10 items-center justify-center rounded-xl bg-indigo-500/10 text-indigo-600 dark:text-indigo-400">
-              <i class="fas fa-layer-group" aria-hidden="true"></i>
-            </span>
-            <h3 class="text-base font-bold text-slate-900 dark:text-white">Frontend</h3>
-          </div>
-          <div class="mt-4 flex flex-wrap gap-2">
-            <span class="liquid-pill rounded-full px-3 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200">Angular</span>
-            <span class="liquid-pill rounded-full px-3 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200">TypeScript</span>
-            <span class="liquid-pill rounded-full px-3 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200">JavaScript (ES6+)</span>
-            <span class="liquid-pill rounded-full px-3 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200">HTML5 / CSS3</span>
-            <span class="liquid-pill rounded-full px-3 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200">Tailwind CSS</span>
-            <span class="liquid-pill rounded-full px-3 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200">Bootstrap</span>
-          </div>
-        </div>
-
-        <div class="reveal-item liquid-card rounded-3xl p-5 sm:p-6">
-          <div class="flex items-center gap-3">
-            <span class="flex h-10 w-10 items-center justify-center rounded-xl bg-sky-500/10 text-sky-700 dark:text-sky-400">
-              <i class="fas fa-cloud" aria-hidden="true"></i>
-            </span>
-            <h3 class="text-base font-bold text-slate-900 dark:text-white">Cloud &amp; Architecture</h3>
-          </div>
-          <div class="mt-4 flex flex-wrap gap-2">
-            <span class="liquid-pill rounded-full px-3 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200">Microsoft Azure</span>
-            <span class="liquid-pill rounded-full px-3 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200">Azure DevOps</span>
-            <span class="liquid-pill rounded-full px-3 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200">DevOps</span>
-            <span class="liquid-pill rounded-full px-3 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200">Microservices</span>
-            <span class="liquid-pill rounded-full px-3 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200">REST API Design</span>
-            <span class="liquid-pill rounded-full px-3 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200">JWT Auth</span>
-            <span class="liquid-pill rounded-full px-3 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200">CI/CD</span>
-          </div>
-        </div>
-
-        <div class="reveal-item liquid-card rounded-3xl p-5 sm:p-6">
-          <div class="flex items-center gap-3">
-            <span class="flex h-10 w-10 items-center justify-center rounded-xl bg-violet-500/10 text-violet-700 dark:text-violet-400">
-              <i class="fas fa-wand-magic-sparkles" aria-hidden="true"></i>
-            </span>
-            <h3 class="text-base font-bold text-slate-900 dark:text-white">Gen AI &amp; Tooling</h3>
-          </div>
-          <div class="mt-4 flex flex-wrap gap-2">
-            <span class="liquid-pill rounded-full px-3 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200">Azure OpenAI</span>
-            <span class="liquid-pill rounded-full px-3 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200">Semantic Kernel</span>
-            <span class="liquid-pill rounded-full px-3 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200">Claude</span>
-            <span class="liquid-pill rounded-full px-3 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200">Gemini</span>
-            <span class="liquid-pill rounded-full px-3 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200">Cursor</span>
-            <span class="liquid-pill rounded-full px-3 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200">Antigravity</span>
-            <span class="liquid-pill rounded-full px-3 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200">GitHub Copilot</span>
-          </div>
-        </div>
-
-        <div class="reveal-item liquid-card rounded-3xl p-5 sm:p-6 sm:col-span-2 lg:col-span-2">
-          <div class="flex items-center gap-3">
-            <span class="flex h-10 w-10 items-center justify-center rounded-xl bg-emerald-500/10 text-emerald-700 dark:text-emerald-400">
-              <i class="fas fa-database" aria-hidden="true"></i>
-            </span>
-            <h3 class="text-base font-bold text-slate-900 dark:text-white">Data, Quality &amp; Security Tooling</h3>
-          </div>
-          <div class="mt-4 flex flex-wrap gap-2">
-            <span class="liquid-pill rounded-full px-3 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200">SQL Server</span>
-            <span class="liquid-pill rounded-full px-3 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200">Redis Caching</span>
-            <span class="liquid-pill rounded-full px-3 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200">Git &amp; GitHub</span>
-            <span class="liquid-pill rounded-full px-3 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200">xUnit Testing</span>
-            <span class="liquid-pill rounded-full px-3 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200">SonarQube</span>
-            <span class="liquid-pill rounded-full px-3 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200">Mend</span>
-            <span class="liquid-pill rounded-full px-3 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200">Clean Architecture</span>
-            <span class="liquid-pill rounded-full px-3 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200">GitHub Actions</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================================================================
-         EXPERIENCE & EDUCATION (Mobile-First Single Rail -> Clean Cards)
-         ================================================================ -->
-    <section id="experience" class="mx-auto max-w-4xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24">
-      <div class="reveal-item text-left sm:text-center">
-        <p class="font-mono text-xs font-medium uppercase tracking-[0.16em] text-brand-700 dark:text-brand-300">Journey</p>
-        <h2 class="mt-2 text-2xl font-extrabold tracking-tight text-slate-900 dark:text-white sm:text-4xl">Experience &amp; Education</h2>
-      </div>
-
-      <ol class="relative mt-10 space-y-5 border-l border-slate-300/70 dark:border-white/15 pl-6 sm:ml-4 sm:space-y-6 sm:pl-8">
-        <li class="reveal-item relative">
-          <span class="absolute -left-[31px] top-6 flex h-3.5 w-3.5 items-center justify-center rounded-full bg-brand-600 ring-4 ring-white/80 dark:bg-brand-400 dark:ring-slate-950/90 sm:-left-[39px]" aria-hidden="true"></span>
-          <div class="liquid-card rounded-3xl p-5 sm:p-6">
-            <div class="flex flex-wrap items-center justify-between gap-2">
-              <span class="inline-flex items-center rounded-full bg-blue-500/10 px-2.5 py-1 text-[11px] font-semibold text-blue-700 ring-1 ring-inset ring-blue-500/20 dark:text-blue-300 dark:ring-blue-400/25">Work</span>
-              <time class="font-mono text-xs font-medium text-slate-500 dark:text-slate-400">Aug 2025 — Present</time>
-            </div>
-            <h3 class="mt-3 text-lg font-bold text-slate-900 dark:text-white">Junior .NET Developer</h3>
-            <p class="text-sm font-semibold text-brand-700 dark:text-brand-300">EPAM Systems</p>
-            <p class="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
-              Building and maintaining enterprise web applications with ASP.NET Core and Angular. Using GitHub Copilot and Claude to accelerate development and improve code quality.
-            </p>
-          </div>
-        </li>
-
-        <li class="reveal-item relative">
-          <span class="absolute -left-[31px] top-6 flex h-3.5 w-3.5 items-center justify-center rounded-full bg-brand-600/80 ring-4 ring-white/80 dark:bg-brand-400/80 dark:ring-slate-950/90 sm:-left-[39px]" aria-hidden="true"></span>
-          <div class="liquid-card rounded-3xl p-5 sm:p-6">
-            <div class="flex flex-wrap items-center justify-between gap-2">
-              <span class="inline-flex items-center rounded-full bg-sky-500/10 px-2.5 py-1 text-[11px] font-semibold text-sky-700 ring-1 ring-inset ring-sky-500/20 dark:text-sky-300 dark:ring-sky-400/25">Internship</span>
-              <time class="font-mono text-xs font-medium text-slate-500 dark:text-slate-400">Jan 2025 — Jun 2025</time>
-            </div>
-            <h3 class="mt-3 text-lg font-bold text-slate-900 dark:text-white">Full Stack .NET Intern</h3>
-            <p class="text-sm font-semibold text-brand-700 dark:text-brand-300">EPAM Systems</p>
-            <p class="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
-              Developed RESTful APIs and Angular frontends. Gained hands-on experience with Entity Framework, Azure services, and microservices architecture.
-            </p>
-          </div>
-        </li>
-
-        <li class="reveal-item relative">
-          <span class="absolute -left-[31px] top-6 flex h-3.5 w-3.5 items-center justify-center rounded-full bg-indigo-600 ring-4 ring-white/80 dark:bg-indigo-400 dark:ring-slate-950/90 sm:-left-[39px]" aria-hidden="true"></span>
-          <div class="liquid-card rounded-3xl p-5 sm:p-6">
-            <div class="flex flex-wrap items-center justify-between gap-2">
-              <span class="inline-flex items-center rounded-full bg-indigo-500/10 px-2.5 py-1 text-[11px] font-semibold text-indigo-700 ring-1 ring-inset ring-indigo-500/20 dark:text-indigo-300 dark:ring-indigo-400/25">Education</span>
-              <time class="font-mono text-xs font-medium text-slate-500 dark:text-slate-400">2021 — 2025</time>
-            </div>
-            <h3 class="mt-3 text-lg font-bold text-slate-900 dark:text-white">B.Tech — Computer Science</h3>
-            <p class="text-sm font-semibold text-indigo-700 dark:text-indigo-300">LNCT University, India</p>
-            <p class="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
-              Built a strong foundation in algorithms, OOP, databases, and system design. Shipped multiple full-stack projects while exploring cloud and AI technologies.
-            </p>
-          </div>
-        </li>
-      </ol>
-    </section>
-
-    <!-- ================================================================
-         CONTACT SECTION (Accessible Form + Clear Error/Success Handling)
-         ================================================================ -->
-    <section id="contact" class="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24">
-      <div class="reveal-item">
-        <p class="font-mono text-xs font-medium uppercase tracking-[0.16em] text-brand-700 dark:text-brand-300">Contact</p>
-        <h2 class="mt-2 text-2xl font-extrabold tracking-tight text-slate-900 dark:text-white sm:text-4xl">Get In Touch</h2>
-        <p class="mt-2 max-w-xl text-sm text-slate-600 dark:text-slate-300 sm:text-base">
-          Open to part-time roles, freelance projects, and collaborations. Let's build something reliable together.
-        </p>
-      </div>
-
-      <div class="mt-8 grid gap-6 lg:mt-10 lg:grid-cols-12 lg:gap-8 items-start">
-        <!-- Contact Cards -->
-        <div class="reveal-item grid gap-3.5 sm:grid-cols-2 lg:col-span-5 lg:grid-cols-1">
-          <div class="liquid-card flex items-center gap-4 rounded-2xl p-4">
-            <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-brand-500/10 text-brand-600 dark:text-brand-400">
-              <i class="fas fa-location-dot" aria-hidden="true"></i>
-            </span>
-            <div class="min-w-0">
-              <h3 class="text-xs font-semibold uppercase tracking-wide text-slate-500 dark:text-slate-400">Location</h3>
-              <p class="mt-0.5 text-sm font-semibold text-slate-900 dark:text-white">Waling, Syangja — Nepal</p>
-            </div>
-          </div>
-
-          <div class="liquid-card flex items-center justify-between gap-3 rounded-2xl p-4">
-            <div class="flex items-center gap-4 min-w-0">
-              <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-brand-500/10 text-brand-600 dark:text-brand-400">
-                <i class="fas fa-envelope" aria-hidden="true"></i>
-              </span>
-              <div class="min-w-0">
-                <h3 class="text-xs font-semibold uppercase tracking-wide text-slate-500 dark:text-slate-400">Email</h3>
-                <a href="mailto:nabintywari111@gmail.com" class="mt-0.5 block truncate text-sm font-semibold text-slate-900 hover:text-brand-600 dark:text-white dark:hover:text-brand-300 transition">nabintywari111@gmail.com</a>
-              </div>
-            </div>
-            <button type="button" data-copy="nabintywari111@gmail.com" aria-label="Copy email address" class="liquid-pill inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl text-slate-600 hover:text-brand-600 dark:text-slate-300 dark:hover:text-brand-300 transition cursor-pointer">
-              <i class="far fa-copy text-xs" aria-hidden="true"></i>
-            </button>
-          </div>
-
-          <div class="liquid-card flex items-center gap-4 rounded-2xl p-4">
-            <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-brand-500/10 text-brand-600 dark:text-brand-400">
-              <i class="fas fa-phone" aria-hidden="true"></i>
-            </span>
-            <div class="min-w-0">
-              <h3 class="text-xs font-semibold uppercase tracking-wide text-slate-500 dark:text-slate-400">Phone</h3>
-              <a href="tel:+9779848244885" class="mt-0.5 block text-sm font-semibold text-slate-900 hover:text-brand-600 dark:text-white dark:hover:text-brand-300 transition">+977 9848244885</a>
-            </div>
-          </div>
-
-          <div class="liquid-card flex items-center gap-4 rounded-2xl p-4">
-            <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-brand-500/10 text-brand-600 dark:text-brand-400">
-              <i class="fab fa-github" aria-hidden="true"></i>
-            </span>
-            <div class="min-w-0">
-              <h3 class="text-xs font-semibold uppercase tracking-wide text-slate-500 dark:text-slate-400">GitHub</h3>
-              <a href="https://github.com/tywarinabin" target="_blank" rel="noopener noreferrer" class="mt-0.5 block truncate text-sm font-semibold text-slate-900 hover:text-brand-600 dark:text-white dark:hover:text-brand-300 transition">github.com/tywarinabin</a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Accessible Contact Form -->
-        <form id="contactForm" novalidate class="reveal-item liquid-glass rounded-3xl p-5 sm:p-8 lg:col-span-7">
-          <!-- Form-Level Error Summary -->
-          <div id="formErrorBanner" role="alert" aria-live="assertive" class="hidden mb-5 rounded-2xl border border-red-300/80 bg-red-50/90 p-3.5 text-sm text-red-800 dark:border-red-500/30 dark:bg-red-950/50 dark:text-red-200">
-            <div class="flex items-start gap-2.5">
-              <i class="fas fa-circle-exclamation mt-0.5 shrink-0" aria-hidden="true"></i>
+          <form id="contactForm" novalidate class="reveal-item liquid-glass contact-form">
+            <div id="formErrorBanner" role="alert" aria-live="assertive" class="hidden form-error-banner">
+              <i class="fas fa-circle-exclamation" aria-hidden="true"></i>
               <span id="formErrorText">Please review the highlighted fields below.</span>
             </div>
-          </div>
 
-          <div class="grid gap-4 sm:grid-cols-2">
-            <div>
-              <label for="contactName" class="mb-1.5 block text-xs font-semibold text-slate-700 dark:text-slate-200">Your Name <span class="text-red-600 dark:text-red-400" aria-hidden="true">*</span></label>
-              <input id="contactName" name="name" type="text" autocomplete="name" maxlength="80" placeholder="Jane Doe" required aria-describedby="nameError" class="liquid-input min-h-11 rounded-2xl px-4 py-2.5 text-sm">
-              <p id="nameError" role="alert" class="mt-1 hidden text-xs font-medium text-red-600 dark:text-red-400"></p>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="contactName" class="form-label">Your Name <span class="req-star" aria-hidden="true">*</span></label>
+                <input id="contactName" name="name" type="text" autocomplete="name" maxlength="80" placeholder="Jane Doe" required aria-describedby="nameError" class="form-input">
+                <p id="nameError" role="alert" class="hidden field-error"></p>
+              </div>
+
+              <div class="form-field">
+                <label for="contactEmail" class="form-label">Your Email <span class="req-star" aria-hidden="true">*</span></label>
+                <input id="contactEmail" name="email" type="email" autocomplete="email" maxlength="120" placeholder="jane@company.com" required aria-describedby="emailError" class="form-input">
+                <p id="emailError" role="alert" class="hidden field-error"></p>
+              </div>
             </div>
 
-            <div>
-              <label for="contactEmail" class="mb-1.5 block text-xs font-semibold text-slate-700 dark:text-slate-200">Your Email <span class="text-red-600 dark:text-red-400" aria-hidden="true">*</span></label>
-              <input id="contactEmail" name="email" type="email" autocomplete="email" maxlength="120" placeholder="jane@company.com" required aria-describedby="emailError" class="liquid-input min-h-11 rounded-2xl px-4 py-2.5 text-sm">
-              <p id="emailError" role="alert" class="mt-1 hidden text-xs font-medium text-red-600 dark:text-red-400"></p>
+            <div class="form-field">
+              <label for="contactSubject" class="form-label">Subject <span class="req-star" aria-hidden="true">*</span></label>
+              <input id="contactSubject" name="subject" type="text" maxlength="140" placeholder="Freelance project inquiry" required aria-describedby="subjectError" class="form-input">
+              <p id="subjectError" role="alert" class="hidden field-error"></p>
             </div>
-          </div>
 
-          <div class="mt-4">
-            <label for="contactSubject" class="mb-1.5 block text-xs font-semibold text-slate-700 dark:text-slate-200">Subject <span class="text-red-600 dark:text-red-400" aria-hidden="true">*</span></label>
-            <input id="contactSubject" name="subject" type="text" maxlength="140" placeholder="Freelance project inquiry" required aria-describedby="subjectError" class="liquid-input min-h-11 rounded-2xl px-4 py-2.5 text-sm">
-            <p id="subjectError" role="alert" class="mt-1 hidden text-xs font-medium text-red-600 dark:text-red-400"></p>
-          </div>
-
-          <div class="mt-4">
-            <div class="mb-1.5 flex items-center justify-between gap-2">
-              <label for="contactMessage" class="block text-xs font-semibold text-slate-700 dark:text-slate-200">Message <span class="text-red-600 dark:text-red-400" aria-hidden="true">*</span></label>
-              <span id="messageCount" class="font-mono text-[11px] text-slate-500 dark:text-slate-400">0 / 2000</span>
+            <div class="form-field">
+              <div class="form-label-row">
+                <label for="contactMessage" class="form-label">Message <span class="req-star" aria-hidden="true">*</span></label>
+                <span id="messageCount" class="char-count">0 / 2000</span>
+              </div>
+              <textarea id="contactMessage" name="message" rows="5" maxlength="2000" placeholder="Tell me about your project, timeline, or role..." required aria-describedby="messageError" class="form-input"></textarea>
+              <p id="messageError" role="alert" class="hidden field-error"></p>
             </div>
-            <textarea id="contactMessage" name="message" rows="5" maxlength="2000" placeholder="Tell me about your project, timeline, or role..." required aria-describedby="messageError" class="liquid-input rounded-2xl px-4 py-3 text-sm resize-y min-h-[128px]"></textarea>
-            <p id="messageError" role="alert" class="mt-1 hidden text-xs font-medium text-red-600 dark:text-red-400"></p>
-          </div>
 
-          <div class="mt-5 flex justify-start">
-            <button type="submit" id="submitBtn" class="liquid-btn-primary inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-full px-7 text-sm font-semibold cursor-pointer sm:w-auto">
-              <i id="submitIcon" class="fas fa-paper-plane text-xs" aria-hidden="true"></i>
-              <span id="submitLabel">Send Message</span>
-            </button>
-          </div>
-        </form>
+            <div class="form-actions">
+              <button type="submit" id="submitBtn" class="btn btn-lg btn-primary">
+                <i id="submitIcon" class="fas fa-paper-plane" aria-hidden="true"></i>
+                <span id="submitLabel">Send Message</span>
+              </button>
+            </div>
+          </form>
+        </div>
       </div>
     </section>
   </main>
 
-  <!-- ================================================================
-       FOOTER (Clean, Real Links Only)
-       ================================================================ -->
-  <footer class="mt-6 px-4 pb-10 sm:px-6 lg:px-8">
-    <div class="liquid-glass mx-auto max-w-6xl rounded-3xl px-5 py-8 text-center sm:px-8">
-      <div class="text-xl font-extrabold tracking-tight text-slate-900 dark:text-white">
-        Nabin <span class="text-brand-600 dark:text-brand-400">Tiwari</span>
-      </div>
-      <p class="mt-1.5 text-xs font-medium text-slate-600 dark:text-slate-400 sm:text-sm">
-        Full Stack Developer · Cloud · Gen AI · Freelancer
-      </p>
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="liquid-glass footer-card">
+      <div class="footer-brand">Nabin <span class="brand-dot">Tiwari</span></div>
+      <p class="footer-tagline">Full Stack Developer · Cloud · Gen AI · Freelancer</p>
 
-      <div class="mt-5 flex items-center justify-center gap-2.5">
-        <a href="https://github.com/tywarinabin" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="liquid-pill inline-flex h-11 w-11 items-center justify-center rounded-full text-slate-700 hover:text-brand-600 dark:text-slate-200 dark:hover:text-brand-300 transition">
-          <i class="fab fa-github text-base" aria-hidden="true"></i>
+      <div class="footer-socials">
+        <a href="https://github.com/tywarinabin" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="icon-btn liquid-pill">
+          <i class="fab fa-github" aria-hidden="true"></i>
         </a>
-        <a href="https://www.linkedin.com/in/nabintiwari/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="liquid-pill inline-flex h-11 w-11 items-center justify-center rounded-full text-slate-700 hover:text-brand-600 dark:text-slate-200 dark:hover:text-brand-300 transition">
-          <i class="fab fa-linkedin text-base" aria-hidden="true"></i>
+        <a href="https://www.linkedin.com/in/nabintiwari/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="icon-btn liquid-pill">
+          <i class="fab fa-linkedin" aria-hidden="true"></i>
         </a>
-        <a href="mailto:nabintywari111@gmail.com" aria-label="Email" class="liquid-pill inline-flex h-11 w-11 items-center justify-center rounded-full text-slate-700 hover:text-brand-600 dark:text-slate-200 dark:hover:text-brand-300 transition">
-          <i class="fas fa-envelope text-base" aria-hidden="true"></i>
+        <a href="mailto:nabintywari111@gmail.com" aria-label="Email" class="icon-btn liquid-pill">
+          <i class="fas fa-envelope" aria-hidden="true"></i>
         </a>
       </div>
 
-      <nav aria-label="Footer navigation" class="mt-5 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-xs font-medium text-slate-600 dark:text-slate-400 sm:text-sm">
-        <a href="#home" class="hover:text-brand-600 dark:hover:text-brand-300 transition">Home</a>
-        <a href="#projects" class="hover:text-brand-600 dark:hover:text-brand-300 transition">Projects</a>
-        <a href="#about" class="hover:text-brand-600 dark:hover:text-brand-300 transition">About</a>
-        <a href="#skills" class="hover:text-brand-600 dark:hover:text-brand-300 transition">Skills</a>
-        <a href="#experience" class="hover:text-brand-600 dark:hover:text-brand-300 transition">Experience</a>
-        <a href="#contact" class="hover:text-brand-600 dark:hover:text-brand-300 transition">Contact</a>
+      <nav aria-label="Footer navigation" class="footer-nav">
+        <a href="#home">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
       </nav>
 
-      <p class="mt-6 border-t border-slate-300/40 dark:border-white/10 pt-5 text-xs text-slate-500 dark:text-slate-400">
+      <p class="footer-copy">
         &copy; <span id="currentYear">2026</span> Nabin Tiwari. All rights reserved.
       </p>
     </div>
   </footer>
 
-  <!-- Accessible Native Confirmation Dialog (Liquid Glass) -->
+  <!-- Confirmation Dialog -->
   <dialog id="confirmDialog" class="liquid-dialog" aria-labelledby="dialogTitle" aria-describedby="dialogDesc">
-    <div class="liquid-glass rounded-3xl p-6 text-center sm:p-8">
-      <div class="mx-auto flex h-12 w-12 items-center justify-center rounded-2xl bg-emerald-500/12 text-emerald-600 dark:text-emerald-400">
-        <i class="fas fa-check text-lg" aria-hidden="true"></i>
+    <div class="liquid-glass dialog-card">
+      <div class="dialog-icon">
+        <i class="fas fa-check" aria-hidden="true"></i>
       </div>
-      <h2 id="dialogTitle" class="mt-4 text-xl font-extrabold tracking-tight text-slate-900 dark:text-white">Message Ready</h2>
-      <p id="dialogDesc" class="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
-        Thanks, <strong id="dialogSenderName" class="text-slate-900 dark:text-white"></strong>. Click below to send your message via your email app.
+      <h2 id="dialogTitle">Message Ready</h2>
+      <p id="dialogDesc">
+        Thanks, <strong id="dialogSenderName"></strong>. Click below to send your message via your email app.
       </p>
-      <div class="mt-6 flex flex-col gap-2.5 sm:flex-row">
-        <a id="dialogMailtoLink" href="mailto:nabintywari111@gmail.com" class="liquid-btn-primary inline-flex min-h-11 flex-1 items-center justify-center gap-2 rounded-full px-5 text-sm font-semibold">
-          <i class="fas fa-envelope text-xs" aria-hidden="true"></i>
+      <div class="dialog-actions">
+        <a id="dialogMailtoLink" href="mailto:nabintywari111@gmail.com" class="btn btn-primary">
+          <i class="fas fa-envelope" aria-hidden="true"></i>
           <span>Open Email App</span>
         </a>
-        <button type="button" id="dialogCloseBtn" class="liquid-btn-secondary inline-flex min-h-11 flex-1 items-center justify-center rounded-full px-5 text-sm font-semibold cursor-pointer">
-          Close
-        </button>
+        <button type="button" id="dialogCloseBtn" class="btn btn-secondary">Close</button>
       </div>
     </div>
   </dialog>
 
-  <!-- Toast Notification Region -->
-  <div id="toastContainer" aria-live="polite" aria-atomic="true" class="fixed bottom-4 left-4 right-4 z-[90] flex flex-col items-center gap-2 pointer-events-none sm:left-auto sm:right-6 sm:bottom-6 sm:items-end"></div>
+  <div id="toastContainer" aria-live="polite" aria-atomic="true" class="toast-container"></div>
 
-  <!-- Back to Top Button -->
-  <button type="button" id="backToTop" aria-label="Back to top" class="back-to-top liquid-pill fixed bottom-5 right-5 z-40 inline-flex h-11 w-11 items-center justify-center rounded-full text-slate-700 hover:text-brand-600 dark:text-slate-200 dark:hover:text-brand-300 cursor-pointer shadow-lg">
-    <i class="fas fa-arrow-up text-sm" aria-hidden="true"></i>
+  <button type="button" id="backToTop" aria-label="Back to top" class="back-to-top icon-btn liquid-pill">
+    <i class="fas fa-arrow-up" aria-hidden="true"></i>
   </button>
 
-  <script src="script.js" defer></script>
+  <script src="script.js?v=20261219" defer></script>
 </body>
 
 </html>

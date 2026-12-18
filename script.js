@@ -68,36 +68,33 @@
       const isError = type === 'error';
       const isSuccess = type === 'success';
 
-      const colorClasses = isError
-        ? 'border-red-300/80 text-red-800 dark:border-red-500/35 dark:text-red-200'
-        : isSuccess
-          ? 'border-emerald-300/80 text-emerald-800 dark:border-emerald-500/35 dark:text-emerald-200'
-          : 'border-slate-300/70 text-slate-800 dark:border-white/15 dark:text-slate-100';
-
+      const variantClass = isError ? 'toast-error' : isSuccess ? 'toast-success' : 'toast-info';
       const iconClass = isError
-        ? 'fas fa-circle-exclamation text-red-600 dark:text-red-400'
+        ? 'fas fa-circle-exclamation'
         : isSuccess
-          ? 'fas fa-circle-check text-emerald-600 dark:text-emerald-400'
-          : 'fas fa-circle-info text-brand-600 dark:text-brand-400';
+          ? 'fas fa-circle-check'
+          : 'fas fa-circle-info';
 
-      toast.className = `toast-item liquid-glass pointer-events-auto flex w-full max-w-sm items-start gap-2.5 rounded-2xl border px-4 py-3 text-xs font-medium shadow-lg sm:text-sm ${colorClasses}`;
+      toast.className = `toast-item liquid-glass ${variantClass}`;
       toast.setAttribute('role', isError ? 'alert' : 'status');
 
       const icon = document.createElement('i');
-      icon.className = `${iconClass} mt-0.5 shrink-0`;
+      icon.className = iconClass;
+      icon.style.marginTop = '0.12rem';
+      icon.style.flexShrink = '0';
       icon.setAttribute('aria-hidden', 'true');
 
       const text = document.createElement('span');
-      text.className = 'flex-1 leading-snug';
+      text.style.flex = '1';
       text.textContent = String(message);
 
       const closeBtn = document.createElement('button');
       closeBtn.type = 'button';
-      closeBtn.className = 'ml-1 inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-full opacity-65 hover:opacity-100 transition cursor-pointer';
+      closeBtn.className = 'toast-close';
       closeBtn.setAttribute('aria-label', 'Dismiss notification');
 
       const closeIcon = document.createElement('i');
-      closeIcon.className = 'fas fa-xmark text-xs';
+      closeIcon.className = 'fas fa-xmark';
       closeIcon.setAttribute('aria-hidden', 'true');
       closeBtn.appendChild(closeIcon);
 
@@ -211,7 +208,7 @@
       drawer.classList.toggle('is-open', isOpen);
       drawer.classList.toggle('is-closed', !isOpen);
       if (menuIcon) {
-        menuIcon.className = isOpen ? 'fas fa-xmark text-base' : 'fas fa-bars text-base';
+        menuIcon.className = isOpen ? 'fas fa-xmark' : 'fas fa-bars';
       }
     }
 
@@ -246,68 +243,22 @@
   }
 
   // =========================================================================
-  // DELAYED / LAZY IMAGE LOADING + SKELETON REVEAL + ERROR FALLBACK
+  // IMAGE ERROR FALLBACK (Real src + native loading="lazy" — never hidden)
   // =========================================================================
   function initLazyImages() {
-    const lazyImages = $$('img.lazy-media');
-    if (!lazyImages.length) return;
-
-    function hydrateImage(img) {
-      if (!img || img.dataset.hydrated === 'true') return;
-      img.dataset.hydrated = 'true';
-
-      const wrap = img.closest('.lazy-media-wrap');
-      const targetSrc = img.dataset.src;
-
-      const onLoad = () => {
-        img.classList.add('is-loaded');
-        if (wrap) wrap.classList.add('is-ready');
+    $$('.media-wrap img').forEach((img) => {
+      const wrap = img.closest('.media-wrap');
+      const showFallback = () => {
+        if (wrap) wrap.classList.add('is-error');
+        handleUnexpectedError('imageLoad', new Error(`Failed to load ${img.getAttribute('src') || 'image'}`));
       };
 
-      const onError = () => {
-        img.classList.add('is-broken');
-        if (wrap) {
-          wrap.classList.remove('is-ready');
-          wrap.classList.add('is-error');
-        }
-        handleUnexpectedError('imageLoad', new Error(`Failed to load ${targetSrc || img.src}`));
-      };
+      img.addEventListener('error', showFallback, { once: true });
 
-      img.addEventListener('load', onLoad, { once: true });
-      img.addEventListener('error', onError, { once: true });
-
-      if (targetSrc) {
-        img.src = targetSrc;
+      if (img.complete && img.naturalWidth === 0) {
+        showFallback();
       }
-
-      if (img.complete) {
-        if (img.naturalWidth > 0) {
-          onLoad();
-        } else if (targetSrc) {
-          // Wait for new targetSrc load event to fire.
-        } else {
-          onError();
-        }
-      }
-    }
-
-    if ('IntersectionObserver' in window) {
-      const observer = new IntersectionObserver(
-        (entries, obs) => {
-          entries.forEach((entry) => {
-            if (entry.isIntersecting) {
-              hydrateImage(entry.target);
-              obs.unobserve(entry.target);
-            }
-          });
-        },
-        { rootMargin: '200px 0px', threshold: 0.01 }
-      );
-
-      lazyImages.forEach((img) => observer.observe(img));
-    } else {
-      lazyImages.forEach(hydrateImage);
-    }
+    });
   }
 
   // =========================================================================
@@ -458,7 +409,7 @@
         toggleLabel.textContent = showAllExtra
           ? 'Show Fewer Projects'
           : `Show More Projects (${extraMatchCount})`;
-        toggleIcon.className = showAllExtra ? 'fas fa-minus text-xs' : 'fas fa-plus text-xs';
+        toggleIcon.className = showAllExtra ? 'fas fa-minus' : 'fas fa-plus';
       }
     }
 
@@ -707,7 +658,7 @@
         }
 
         if (submitBtn) submitBtn.disabled = true;
-        if (submitIcon) submitIcon.className = 'fas fa-spinner fa-spin text-xs';
+        if (submitIcon) submitIcon.className = 'fas fa-spinner fa-spin';
         if (submitLabel) submitLabel.textContent = 'Preparing...';
 
         const bodyText = `Name: ${values.name}\nEmail: ${values.email}\n\n${values.message}`;
@@ -719,7 +670,7 @@
 
         window.setTimeout(() => {
           if (submitBtn) submitBtn.disabled = false;
-          if (submitIcon) submitIcon.className = 'fas fa-paper-plane text-xs';
+          if (submitIcon) submitIcon.className = 'fas fa-paper-plane';
           if (submitLabel) submitLabel.textContent = 'Send Message';
           form.reset();
           updateMessageCounter();
@@ -727,7 +678,7 @@
         }, 250);
       } catch (err) {
         if (submitBtn) submitBtn.disabled = false;
-        if (submitIcon) submitIcon.className = 'fas fa-paper-plane text-xs';
+        if (submitIcon) submitIcon.className = 'fas fa-paper-plane';
         if (submitLabel) submitLabel.textContent = 'Send Message';
         handleUnexpectedError('contactSubmit', err);
         showFormBanner('An unexpected error occurred while preparing your message. Please email nabintywari111@gmail.com directly.');
